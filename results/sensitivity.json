@@ -1,0 +1,275 @@
+{
+ "fuzzy-dl-owl2": "1.0.30",
+ "seed": 20260923,
+ "n_draws": 500,
+ "lambdas": [
+  0.25,
+  0.5,
+  1.0
+ ],
+ "scenarios": 1526,
+ "queries without answer (inconsistent KB), by scenario": {
+  "w-sum-zero": 222
+ },
+ "baseline_vs_applications": {
+  "n": 396,
+  "max_abs_diff": 0.0
+ },
+ "fails_when": {
+  "App1 ES: territories of highest degree": "only if weight of TerritoryWithHighUnemployment in ES < 0.0030030030030030034 (degrees equal to 4 decimals)",
+  "App1 BSES >= ES on every territory": "first OWA weight of BSES < weight of TerritoryWithHighUnemployment in ES",
+  "App5 ES: peak year of every country": {
+   "ratio": "TerritoryInEconomicDecline / TerritoryWithHighUnemployment",
+   "at most": 0.7833,
+   "binding": "Portugal_2020 vs Portugal_2015"
+  },
+  "App3 SEP: order of the group means": {
+   "lowest group": "middle income",
+   "fails iff sum_c w_c d_c >= 0 for some group, d": {
+    "euro area": {
+     "TerritoryWithHighEconomicGrowth": 0.08823529411764708,
+     "TerritoryWithLowPoverty": -0.0031250000000000444,
+     "TerritoryWithLowInequality": 0.0,
+     "TerritoryWithHighCleanEnergyAccess": -0.23167499999999996
+    },
+    "other high income": {
+     "TerritoryWithHighEconomicGrowth": 0.09999999999999998,
+     "TerritoryWithLowPoverty": -0.0031250000000000444,
+     "TerritoryWithLowInequality": 0.0,
+     "TerritoryWithHighCleanEnergyAccess": -0.23167499999999996
+    }
+   },
+   "approximately": {
+    "ratio": "TerritoryWithHighCleanEnergyAccess / TerritoryWithHighEconomicGrowth",
+    "at most": 0.43163914967087513
+   }
+  }
+ },
+ "shares": {
+  "0.25": {
+   "App1 ES: territories of highest degree": 1.0,
+   "App1 BSES >= ES on every territory": 0.868,
+   "App3 GTR: order of the group means": 1.0,
+   "App3 SEP: order of the group means": 0.97,
+   "App5 ES: peak year of every country": 0.86,
+   "App5 Recovery: snapshots of highest degree": 1.0
+  },
+  "0.5": {
+   "App1 ES: territories of highest degree": 1.0,
+   "App1 BSES >= ES on every territory": 0.568,
+   "App3 GTR: order of the group means": 1.0,
+   "App3 SEP: order of the group means": 0.868,
+   "App5 ES: peak year of every country": 0.656,
+   "App5 Recovery: snapshots of highest degree": 1.0
+  },
+  "1.0": {
+   "App1 ES: territories of highest degree": 0.998,
+   "App1 BSES >= ES on every territory": 0.356,
+   "App3 GTR: order of the group means": 1.0,
+   "App3 SEP: order of the group means": 0.744,
+   "App5 ES: peak year of every country": 0.514,
+   "App5 Recovery: snapshots of highest degree": 1.0
+  }
+ },
+ "checks": {
+  "0.25": {
+   "ES top fails only below the precision threshold": true,
+   "BSES >= ES fails exactly as stated": true,
+   "ES peak fails exactly as stated": true,
+   "SEP order: share of draws misclassified by the approximate ratio": 0.006
+  },
+  "0.5": {
+   "ES top fails only below the precision threshold": true,
+   "BSES >= ES fails exactly as stated": true,
+   "ES peak fails exactly as stated": true,
+   "SEP order: share of draws misclassified by the approximate ratio": 0.008
+  },
+  "1.0": {
+   "ES top fails only below the precision threshold": true,
+   "BSES >= ES fails exactly as stated": true,
+   "ES peak fails exactly as stated": true,
+   "SEP order: share of draws misclassified by the approximate ratio": 0.008
+  }
+ },
+ "degrees": {
+  "2021 BNS": {
+   "0.25": {
+    "widest 5-95% band": 0.19112,
+    "max reversed pairs": 0.0
+   },
+   "0.5": {
+    "widest 5-95% band": 0.382335,
+    "max reversed pairs": 0.0
+   },
+   "1.0": {
+    "widest 5-95% band": 0.76467,
+    "max reversed pairs": 0.0
+   }
+  },
+  "2021 ES": {
+   "0.25": {
+    "widest 5-95% band": 0.18895499999999993,
+    "max reversed pairs": 0.0
+   },
+   "0.5": {
+    "widest 5-95% band": 0.37790499999999994,
+    "max reversed pairs": 0.0
+   },
+   "1.0": {
+    "widest 5-95% band": 0.7560099999999998,
+    "max reversed pairs": 0.0
+   }
+  },
+  "2021 SDS": {
+   "0.25": {
+    "widest 5-95% band": 0.13373,
+    "max reversed pairs": 0.0
+   },
+   "0.5": {
+    "widest 5-95% band": 0.267455,
+    "max reversed pairs": 0.0
+   },
+   "1.0": {
+    "widest 5-95% band": 0.5350049999999998,
+    "max reversed pairs": 0.0
+   }
+  },
+  "2021 BSES": {
+   "0.25": {
+    "widest 5-95% band": 0.1586399999999999,
+    "max reversed pairs": 0.0
+   },
+   "0.5": {
+    "widest 5-95% band": 0.31718499999999994,
+    "max reversed pairs": 0.0
+   },
+   "1.0": {
+    "widest 5-95% band": 0.6343699999999999,
+    "max reversed pairs": 0.0
+   }
+  },
+  "2021 SA": {
+   "0.25": {
+    "widest 5-95% band": 0.11525000000000002,
+    "max reversed pairs": 0.0
+   },
+   "0.5": {
+    "widest 5-95% band": 0.2305249999999999,
+    "max reversed pairs": 0.0
+   },
+   "1.0": {
+    "widest 5-95% band": 0.5156699999999996,
+    "max reversed pairs": 0.0
+   }
+  },
+  "2021 GTR": {
+   "0.25": {
+    "widest 5-95% band": 0.1783099999999999,
+    "max reversed pairs": 0.0
+   },
+   "0.5": {
+    "widest 5-95% band": 0.3568149999999998,
+    "max reversed pairs": 0.0
+   },
+   "1.0": {
+    "widest 5-95% band": 0.7136249999999997,
+    "max reversed pairs": 0.0
+   }
+  },
+  "2021 SEP": {
+   "0.25": {
+    "widest 5-95% band": 0.16879999999999995,
+    "max reversed pairs": 0.008547008547008548
+   },
+   "0.5": {
+    "widest 5-95% band": 0.33749999999999974,
+    "max reversed pairs": 0.017094017094017096
+   },
+   "1.0": {
+    "widest 5-95% band": 0.6750049999999996,
+    "max reversed pairs": 0.038461538461538464
+   }
+  },
+  "2021 IR": {
+   "0.25": {
+    "widest 5-95% band": 0.18452499999999983,
+    "max reversed pairs": 0.09547738693467336
+   },
+   "0.5": {
+    "widest 5-95% band": 0.3691349999999999,
+    "max reversed pairs": 0.10552763819095477
+   },
+   "1.0": {
+    "widest 5-95% band": 0.7382799999999998,
+    "max reversed pairs": 0.12562814070351758
+   }
+  },
+  "app5 ES": {
+   "0.25": {
+    "widest 5-95% band": 0.18895499999999993,
+    "max reversed pairs": 0.028862478777589132
+   },
+   "0.5": {
+    "widest 5-95% band": 0.37790499999999994,
+    "max reversed pairs": 0.03904923599320883
+   },
+   "1.0": {
+    "widest 5-95% band": 0.7560099999999998,
+    "max reversed pairs": 0.042444821731748725
+   }
+  },
+  "app5 SEP": {
+   "0.25": {
+    "widest 5-95% band": 0.1758149999999999,
+    "max reversed pairs": 0.0
+   },
+   "0.5": {
+    "widest 5-95% band": 0.35153,
+    "max reversed pairs": 0.0
+   },
+   "1.0": {
+    "widest 5-95% band": 0.703155,
+    "max reversed pairs": 0.0
+   }
+  },
+  "app5 Rec": {
+   "0.25": {
+    "widest 5-95% band": 0.25410999999999995,
+    "max reversed pairs": 0.05182072829131653
+   },
+   "0.5": {
+    "widest 5-95% band": 0.48602499999999993,
+    "max reversed pairs": 0.09103641456582633
+   },
+   "1.0": {
+    "widest 5-95% band": 0.8582299999999998,
+    "max reversed pairs": 0.12464985994397759
+   }
+  }
+ },
+ "leave_one_out": {
+  "TerritoryInEconomicDecline dropped from ES": [
+   "App1 BSES >= ES on every territory",
+   "App5 ES: peak year of every country"
+  ],
+  "TerritoryWithHighUnemployment dropped from ES": [
+   "App1 ES: territories of highest degree",
+   "App5 Recovery: snapshots of highest degree"
+  ],
+  "TerritoryWithHighCleanEnergyAccess dropped from GTR": [
+   "App3 GTR: order of the group means"
+  ],
+  "TerritoryWithHighEconomicGrowth dropped from SEP": [
+   "App5 Recovery: snapshots of highest degree"
+  ],
+  "TerritoryWithHighCleanEnergyAccess dropped from SEP": [
+   "App3 SEP: order of the group means"
+  ]
+ },
+ "non_compensatory_max_stress": {
+  "w-sum-zero": 0.0,
+  "l-and": 0.0,
+  "g-and": 0.0
+ },
+ "seconds": 3652
+}

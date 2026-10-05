@@ -1,0 +1,5 @@
+(define-concept JoblessGrowth
+    (and (some economicGrowthRate PositiveEconomicGrowth) (some unemploymentRate HighUnemployment)))
+(define-concept Recovery (and SustainableEconomicPerformance (not EconomicStress)))
+(min-instance? Greece_2015 EconomicStress)
+(min-instance? Greece_2015 Recovery)

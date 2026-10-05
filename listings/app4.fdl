@@ -1,0 +1,15 @@
+    (define-modifier very linear-modifier(2.0))
+    (define-concept JoblessGrowth
+        (and (some economicGrowthRate PositiveEconomicGrowth) (some unemploymentRate HighUnemployment)))
+    (define-concept VeryHighUnemployment (some unemploymentRate (very HighUnemployment)))
+    (define-concept SocialAlarm
+        (owa (0.5 0.3 0.2) (BasicNeedsStress EconomicStress StructuralDevelopmentStress)))
+    (define-concept InclusiveRebound
+        (w-sum (0.5 TerritoryWithHighEconomicGrowth) (0.25 TerritoryWithLowUnemployment)
+               (0.25 TerritoryWithLowPoverty)))
+    (min-subs? BasicNeedsStress SevereBasicNeedsDeprivation)
+    (min-subs? EconomicStress StructuralLockInRisk)
+    (max-sat? (and (some povertyRate LowPoverty) (some povertyRate HighPoverty)))
+    (max-sat? (and (some povertyRate ModeratePoverty) (some povertyRate HighPoverty)))
+    (max-sat? (and SevereBasicNeedsDeprivation (not BasicNeedsStress)))
+    

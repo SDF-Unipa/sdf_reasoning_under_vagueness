@@ -1,0 +1,18 @@
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\begin{tabularx}{\fulllength}{Xc}
+\toprule
+\textbf{Query} & \textbf{Answer}\\
+\midrule
+\texttt{(min-subs? \allowbreak BasicNeedsStress \allowbreak SevereBasicNeedsDeprivation)} & 0.75\\
+\texttt{(min-subs? \allowbreak EconomicStress \allowbreak StructuralLockInRisk)} & 1.0\\
+\texttt{(min-subs? \allowbreak StructuralDevelopmentStress \allowbreak SevereBasicNeedsDeprivation)} & 0.45\\
+\texttt{(max-sat? \allowbreak (and \allowbreak (some \allowbreak povertyRate \allowbreak LowPoverty) \allowbreak (some \allowbreak povertyRate \allowbreak HighPoverty)))} & 0.0\\
+\texttt{(max-sat? \allowbreak (and \allowbreak (some \allowbreak povertyRate \allowbreak ModeratePoverty) \allowbreak (some \allowbreak povertyRate \allowbreak HighPoverty)))} & 0.0\\
+\texttt{(max-sat? \allowbreak (and \allowbreak (some \allowbreak unemploymentRate \allowbreak ModerateUnemployment) \allowbreak (some \allowbreak unemploymentRate \allowbreak HighUnemployment)))} & 0.0\\
+\texttt{(max-sat? \allowbreak (and \allowbreak SevereBasicNeedsDeprivation \allowbreak (not \allowbreak BasicNeedsStress)))} & 0.25\\
+\texttt{(max-sat? \allowbreak (and \allowbreak StructuralLockInRisk \allowbreak (not \allowbreak EconomicStress)))} & 0.0\\
+\texttt{(max-sat? \allowbreak JoblessGrowth)} & 1.0\\
+\bottomrule
+\end{tabularx}
+\end{adjustwidth}

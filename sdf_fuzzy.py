@@ -25,6 +25,7 @@ import shutil
 import sqlite3
 import time
 import typing
+import warnings
 
 import rdflib
 import sdf_index
@@ -34,9 +35,9 @@ from rdflib.namespace import OWL, RDF, RDFS, XSD
 ROOT = sdf_index.ROOT  # fuzzy_ontology/
 # Directory of the current script.
 CODE = pathlib.Path(__file__).resolve().parent
-# Directory for generated LaTeX tables.
-TABLES = CODE.parent / "tables"  # LaTeX tables included by main.tex
-TABLES.mkdir(parents=True, exist_ok=True)  # standalone clones: created on first use
+# Directory for the generated LaTeX tables, in the repository root (as listings/).
+TABLES = CODE / "tables"  # LaTeX tables included by main.tex
+TABLES.mkdir(exist_ok=True)
 # Base IRI and namespaces for the fuzzy ontology.
 BASE = "http://www.semanticweb.org/ontologies/fuzzydl_ontology"
 # Dictionary of namespace prefixes to full IRIs.
@@ -278,7 +279,7 @@ def prune_slice(
 
     Used by the applications that select the countries: a country carries ~100 cluster-membership
     records (one per model and cluster type) that the questions never use and that would multiply
-    the translation time of the Fuzzy OWL 2 converter (see the paper, Section 3.7). Returns the number of triples removed.
+    the translation time of the Fuzzy OWL 2 converter (see the paper, section Cost and Limitations). Returns the number of triples removed.
 
     Args:
         owl (pathlib.Path): The path to the slice OWL file to be pruned.
@@ -315,7 +316,11 @@ def prune_slice(
 
 
 def build_kb(
-    individuals: set[str], workdir: pathlib.Path, axioms="", patches=(), prune=False
+    individuals: set[str],
+    workdir: pathlib.Path,
+    axioms="",
+    patches=(),
+    prune=False,
 ) -> tuple[pathlib.Path, dict]:
     """
     Write the slice OWL file, convert it to fuzzyDL and append the analyst ``axioms`` (fuzzyDL text).
@@ -331,7 +336,7 @@ def build_kb(
         tuple[pathlib.Path, dict]: The path to the generated KB and a dictionary of statistics.
     """
     # Ensure the working directory exists and copy the configuration file.
-    workdir = pathlib.Path(workdir)
+    workdir = pathlib.Path(workdir).resolve()  # absolute: build_kb chdirs into it before translating
     workdir.mkdir(parents=True, exist_ok=True)
     # Copy the configuration file to the working directory.
     shutil.copy(
@@ -393,7 +398,7 @@ def solve(
 ) -> tuple[list[dict[str, object]], float]:
     """Append ``queries`` (fuzzyDL query lines) to the KB and solve them one by one.
 
-    Returns [{"query", "value", "seconds"}] in the order of the queries; ``value`` is None when the KB is inconsistent for that query. With ``fresh`` every query is answered on a freshly parsed KB: the workaround used with fuzzy-dl-owl2 1.0.27, whose ABox-free clone inherited the ``processed_assertions`` of the expanded base KB (TBox queries after an instance query returned trivial bounds) and whose shallow clone of the blocking bookkeeping crashed in batch mode; bothare fixed in the patched version used for the paper, so the default is a single batch.
+    Returns [{"query", "value", "seconds"}] in the order of the queries; ``value`` is None when the KB is inconsistent for that query. With ``fresh`` every query is answered on a freshly parsed KB: the workaround used with fuzzy-dl-owl2 1.0.27, whose ABox-free clone inherited the ``processed_assertions`` of the expanded base KB (TBox queries after an instance query returned trivial bounds) and whose shallow clone of the blocking bookkeeping crashed in batch mode; both are fixed since fuzzy-dl-owl2 1.0.30, so the default is a single batch.
 
     Args:
         kb: Path to the KB file.
@@ -436,7 +441,12 @@ def solve(
     os.chdir(workdir)
     try:
         from fuzzy_dl_owl2.fuzzydl.parser import DLParserFast
+        from fuzzy_dl_owl2.fuzzydl.util import constants
 
+        # Pin the MILP big-M: fuzzy-dl-owl2 1.0.30 keeps Gurobi's ~2.1e12, with which the coefficients lose
+        # ~1e-4 of precision and a graded assertion equal to the exact degree makes the KB inconsistent; the
+        # values these KBs constrain are at most 1000, so 1e6 is ample (fuzzy-dl-owl2 >= 1.0.35 derives it itself).
+        constants.MAXVAL, constants.MAXVAL2 = 1_000_000, 2_000_000
         t0 = time.time()
         # Parse the KB and extract the queries.
         kb_obj, qs = DLParserFast.get_kb(str(kbq))
@@ -553,4 +563,8 @@ def value(results: list[dict], i: int) -> float:
         The numeric value of the i-th result, or 0.0 if the value is None.
     """
     v = results[i]["value"]
-    return 0.0 if v is None else float(v)
+    if v is None:
+        # an inconsistent KB entails every degree: taking 0.0 is safe only if the caller knows it happened
+        warnings.warn(f"inconsistent KB for query {results[i]['query']!r}: value taken as 0.0")
+        return 0.0
+    return float(v)

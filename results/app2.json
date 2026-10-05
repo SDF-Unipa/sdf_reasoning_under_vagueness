@@ -4,543 +4,1050 @@
   "schema_files": [
    "SDF_ext.owl"
   ],
-  "individuals": 2653,
-  "triples": 34212,
+  "individuals": 4119,
+  "triples": 49638,
   "renamed": {
-   "1.1.1_a_Latvia_2021": "1.1.1_(a)_Latvia_2021",
-   "1.1.1_a_Croatia_2021": "1.1.1_(a)_Croatia_2021",
-   "1.1.1_a_Serbia_2021": "1.1.1_(a)_Serbia_2021",
-   "Indicator_1.1.1_a": "Indicator_1.1.1_(a)",
-   "1.1.1_a_United_States_2021": "1.1.1_(a)_United_States_2021",
-   "1.1.1_a_Armenia_2021": "1.1.1_(a)_Armenia_2021",
-   "1.1.1_a_France_2021": "1.1.1_(a)_France_2021",
-   "1.1.1_a_Italy_2021": "1.1.1_(a)_Italy_2021",
-   "1.1.1_a_Spain_2021": "1.1.1_(a)_Spain_2021",
-   "1.1.1_a_Belgium_2021": "1.1.1_(a)_Belgium_2021",
+   "1.1.1_a_Germany_2021": "1.1.1_(a)_Germany_2021",
    "1.1.1_a_Romania_2021": "1.1.1_(a)_Romania_2021",
-   "1.1.1_a_Estonia_2021": "1.1.1_(a)_Estonia_2021",
+   "1.1.1_a_United_Kingdom_2021": "1.1.1_(a)_United_Kingdom_2021",
+   "1.1.1_a_Bulgaria_2021": "1.1.1_(a)_Bulgaria_2021",
+   "1.1.1_a_Switzerland_2021": "1.1.1_(a)_Switzerland_2021",
+   "1.1.1_a_Austria_2021": "1.1.1_(a)_Austria_2021",
    "1.1.1_a_Slovenia_2021": "1.1.1_(a)_Slovenia_2021",
    "1.1.1_a_Greece_2021": "1.1.1_(a)_Greece_2021",
-   "1.1.1_a_Switzerland_2021": "1.1.1_(a)_Switzerland_2021",
-   "1.1.1_a_Israel_2021": "1.1.1_(a)_Israel_2021",
-   "1.1.1_a_Germany_2021": "1.1.1_(a)_Germany_2021",
+   "1.1.1_a_France_2021": "1.1.1_(a)_France_2021",
+   "1.1.1_a_Denmark_2021": "1.1.1_(a)_Denmark_2021",
+   "1.1.1_a_Belgium_2021": "1.1.1_(a)_Belgium_2021",
+   "1.1.1_a_Slovakia_2021": "1.1.1_(a)_Slovakia_2021",
+   "1.1.1_a_Spain_2021": "1.1.1_(a)_Spain_2021",
    "1.1.1_a_Republic_of_Moldova_2021": "1.1.1_(a)_Republic_of_Moldova_2021",
+   "1.1.1_a_Sweden_2021": "1.1.1_(a)_Sweden_2021",
+   "1.1.1_a_Latvia_2021": "1.1.1_(a)_Latvia_2021",
+   "1.1.1_a_Finland_2021": "1.1.1_(a)_Finland_2021",
    "1.1.1_a_Norway_2021": "1.1.1_(a)_Norway_2021",
    "1.1.1_a_Luxembourg_2021": "1.1.1_(a)_Luxembourg_2021",
+   "1.1.1_a_Canada_2021": "1.1.1_(a)_Canada_2021",
+   "1.1.1_a_Italy_2021": "1.1.1_(a)_Italy_2021",
+   "1.1.1_a_Croatia_2021": "1.1.1_(a)_Croatia_2021",
+   "1.1.1_a_Russian_Federation_2021": "1.1.1_(a)_Russian_Federation_2021",
+   "1.1.1_a_Turkiye_2021": "1.1.1_(a)_Turkiye_2021",
+   "1.1.1_a_Poland_2021": "1.1.1_(a)_Poland_2021",
    "1.1.1_a_Czechia_2021": "1.1.1_(a)_Czechia_2021",
+   "1.1.1_a_Georgia_2021": "1.1.1_(a)_Georgia_2021",
    "1.1.1_a_Lithuania_2021": "1.1.1_(a)_Lithuania_2021",
-   "1.1.1_a_Sweden_2021": "1.1.1_(a)_Sweden_2021",
+   "1.1.1_a_Bosnia_and_Herzegovina_2021": "1.1.1_(a)_Bosnia_and_Herzegovina_2021",
    "1.1.1_a_Portugal_2021": "1.1.1_(a)_Portugal_2021",
-   "1.1.1_a_Austria_2021": "1.1.1_(a)_Austria_2021",
-   "1.1.1_a_United_Kingdom_2021": "1.1.1_(a)_United_Kingdom_2021",
-   "1.1.1_a_Slovakia_2021": "1.1.1_(a)_Slovakia_2021",
-   "1.1.1_a_Ireland_2021": "1.1.1_(a)_Ireland_2021",
-   "1.1.1_a_Denmark_2021": "1.1.1_(a)_Denmark_2021",
    "1.1.1_a_Netherlands_2021": "1.1.1_(a)_Netherlands_2021",
-   "1.1.1_a_Finland_2021": "1.1.1_(a)_Finland_2021",
-   "1.1.1_a_Poland_2021": "1.1.1_(a)_Poland_2021"
+   "Indicator_1.1.1_a": "Indicator_1.1.1_(a)",
+   "1.1.1_a_Estonia_2021": "1.1.1_(a)_Estonia_2021",
+   "1.1.1_a_Montenegro_2021": "1.1.1_(a)_Montenegro_2021",
+   "1.1.1_a_United_States_2021": "1.1.1_(a)_United_States_2021",
+   "1.1.1_a_Serbia_2021": "1.1.1_(a)_Serbia_2021",
+   "1.1.1_a_Israel_2021": "1.1.1_(a)_Israel_2021",
+   "1.1.1_a_Ireland_2021": "1.1.1_(a)_Ireland_2021",
+   "1.1.1_a_Armenia_2021": "1.1.1_(a)_Armenia_2021"
   },
-  "pruned_triples": 23431,
-  "slice_seconds": 2.15,
-  "owl2fdl_seconds": 219.32,
-  "kb_lines": 3183
+  "pruned_triples": 35045,
+  "slice_seconds": 3.76,
+  "owl2fdl_seconds": 538.51,
+  "kb_lines": 5497
  },
- "parse_seconds": 0.12,
+ "parse_seconds": 0.23,
  "results": [
   {
    "query": "Is Armenia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 5.765
+   "seconds": 2.348
   },
   {
    "query": "Is Austria_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.548
+   "seconds": 0.71
   },
   {
    "query": "Is Belgium_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.502
+   "seconds": 1.293
   },
   {
    "query": "Is Croatia_2021 instance of EconomicStress ? >= ",
    "value": 0.2333,
-   "seconds": 2.481
+   "seconds": 0.725
   },
   {
    "query": "Is Czechia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 3.009
+   "seconds": 1.345
   },
   {
    "query": "Is Denmark_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.523
+   "seconds": 0.732
   },
   {
    "query": "Is Estonia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.537
+   "seconds": 1.325
   },
   {
    "query": "Is Finland_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.555
+   "seconds": 0.736
   },
   {
    "query": "Is France_2021 instance of EconomicStress ? >= ",
    "value": 0.0058,
-   "seconds": 3.092
+   "seconds": 1.279
   },
   {
    "query": "Is Germany_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.592
+   "seconds": 0.721
   },
   {
    "query": "Is Greece_2021 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.552
+   "seconds": 1.438
   },
   {
    "query": "Is Ireland_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.537
+   "seconds": 0.747
   },
   {
    "query": "Is Israel_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.552
+   "seconds": 0.714
   },
   {
    "query": "Is Italy_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.539
+   "seconds": 1.23
   },
   {
    "query": "Is Latvia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 3.056
+   "seconds": 1.304
   },
   {
    "query": "Is Lithuania_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.563
+   "seconds": 0.719
   },
   {
    "query": "Is Luxembourg_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.893
+   "seconds": 1.283
   },
   {
    "query": "Is Netherlands_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.524
+   "seconds": 0.724
   },
   {
    "query": "Is Norway_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.537
+   "seconds": 1.278
   },
   {
    "query": "Is Poland_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 3.062
+   "seconds": 0.689
   },
   {
    "query": "Is Portugal_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.625
+   "seconds": 1.284
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.558
+   "seconds": 0.723
   },
   {
    "query": "Is Romania_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.551
+   "seconds": 1.307
   },
   {
    "query": "Is Serbia_2021 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.549
+   "seconds": 0.74
   },
   {
    "query": "Is Slovakia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.491
+   "seconds": 1.303
   },
   {
    "query": "Is Slovenia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.992
+   "seconds": 0.755
   },
   {
    "query": "Is Spain_2021 instance of EconomicStress ? >= ",
    "value": 0.3383,
-   "seconds": 2.523
+   "seconds": 1.357
   },
   {
    "query": "Is Sweden_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.511
+   "seconds": 0.653
   },
   {
    "query": "Is Switzerland_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 3.11
+   "seconds": 1.355
   },
   {
    "query": "Is United_Kingdom_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.551
+   "seconds": 0.661
   },
   {
    "query": "Is United_States_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.555
+   "seconds": 1.422
+  },
+  {
+   "query": "Is Albania_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.713
+  },
+  {
+   "query": "Is Andorra_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.379
+  },
+  {
+   "query": "Is Azerbaijan_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.773
+  },
+  {
+   "query": "Is Belarus_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.312
+  },
+  {
+   "query": "Is Bosnia_and_Herzegovina_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.709
+  },
+  {
+   "query": "Is Bulgaria_2021 instance of EconomicStress ? >= ",
+   "value": 0.0467,
+   "seconds": 0.683
+  },
+  {
+   "query": "Is Canada_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.423
+  },
+  {
+   "query": "Is Georgia_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.387
+  },
+  {
+   "query": "Is Hungary_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.779
+  },
+  {
+   "query": "Is Liechtenstein_2021 instance of EconomicStress ? >= ",
+   "value": 0.008,
+   "seconds": 1.284
+  },
+  {
+   "query": "Is Monaco_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.705
+  },
+  {
+   "query": "Is Montenegro_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.279
+  },
+  {
+   "query": "Is North_Macedonia_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.662
+  },
+  {
+   "query": "Is Russian_Federation_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.319
+  },
+  {
+   "query": "Is San_Marino_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.642
+  },
+  {
+   "query": "Is Turkiye_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.32
+  },
+  {
+   "query": "Is Ukraine_2021 instance of EconomicStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.674
   },
   {
    "query": "Is Armenia_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.541
+   "seconds": 1.307
   },
   {
    "query": "Is Austria_2021 instance of StressedNeighbourhood ? >= ",
-   "value": 0.0,
-   "seconds": 2.754
+   "value": 0.008,
+   "seconds": 0.752
   },
   {
    "query": "Is Belgium_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0058,
-   "seconds": 3.287
+   "seconds": 1.29
   },
   {
    "query": "Is Croatia_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.35,
-   "seconds": 2.638
+   "seconds": 0.733
   },
   {
    "query": "Is Czechia_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.61
+   "seconds": 1.333
   },
   {
    "query": "Is Denmark_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.578
+   "seconds": 0.659
   },
   {
    "query": "Is Estonia_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.589
+   "seconds": 1.463
   },
   {
    "query": "Is Finland_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.508
+   "seconds": 0.7
   },
   {
    "query": "Is France_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.3383,
-   "seconds": 3.078
+   "seconds": 1.348
   },
   {
    "query": "Is Germany_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0058,
-   "seconds": 2.605
+   "seconds": 0.748
   },
   {
    "query": "Is Greece_2021 instance of StressedNeighbourhood ? >= ",
-   "value": 0.0,
-   "seconds": 2.533
+   "value": 0.0467,
+   "seconds": 1.294
   },
   {
    "query": "Is Ireland_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.605
+   "seconds": 0.658
   },
   {
    "query": "Is Israel_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.507
+   "seconds": 1.301
   },
   {
    "query": "Is Italy_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0058,
-   "seconds": 3.304
+   "seconds": 0.686
   },
   {
    "query": "Is Latvia_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.654
+   "seconds": 1.337
   },
   {
    "query": "Is Lithuania_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.614
+   "seconds": 0.661
   },
   {
    "query": "Is Luxembourg_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0058,
-   "seconds": 2.554
+   "seconds": 1.368
   },
   {
    "query": "Is Netherlands_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.561
+   "seconds": 0.665
   },
   {
    "query": "Is Norway_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.504
+   "seconds": 1.33
   },
   {
    "query": "Is Poland_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 3.113
+   "seconds": 0.716
   },
   {
    "query": "Is Portugal_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.3383,
-   "seconds": 2.744
+   "seconds": 1.287
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.785
+   "seconds": 0.736
   },
   {
    "query": "Is Romania_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.35,
-   "seconds": 2.637
+   "seconds": 1.289
   },
   {
    "query": "Is Serbia_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.2333,
-   "seconds": 2.527
+   "seconds": 0.767
   },
   {
    "query": "Is Slovakia_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 3.062
+   "seconds": 1.26
   },
   {
    "query": "Is Slovenia_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.2333,
-   "seconds": 2.666
+   "seconds": 1.329
   },
   {
    "query": "Is Spain_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0058,
-   "seconds": 2.704
+   "seconds": 0.668
   },
   {
    "query": "Is Sweden_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.697
+   "seconds": 1.343
   },
   {
    "query": "Is Switzerland_2021 instance of StressedNeighbourhood ? >= ",
-   "value": 0.0058,
-   "seconds": 3.23
+   "value": 0.008,
+   "seconds": 0.666
   },
   {
    "query": "Is United_Kingdom_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.584
+   "seconds": 1.352
   },
   {
    "query": "Is United_States_2021 instance of StressedNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.637
+   "seconds": 0.679
+  },
+  {
+   "query": "Is Albania_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.35,
+   "seconds": 1.337
+  },
+  {
+   "query": "Is Andorra_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.3383,
+   "seconds": 0.701
+  },
+  {
+   "query": "Is Azerbaijan_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 1.295
+  },
+  {
+   "query": "Is Belarus_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 0.839
+  },
+  {
+   "query": "Is Bosnia_and_Herzegovina_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.35,
+   "seconds": 1.299
+  },
+  {
+   "query": "Is Bulgaria_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.35,
+   "seconds": 0.747
+  },
+  {
+   "query": "Is Canada_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 1.282
+  },
+  {
+   "query": "Is Georgia_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 0.763
+  },
+  {
+   "query": "Is Hungary_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.35,
+   "seconds": 1.32
+  },
+  {
+   "query": "Is Liechtenstein_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 0.723
+  },
+  {
+   "query": "Is Monaco_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.0058,
+   "seconds": 1.274
+  },
+  {
+   "query": "Is Montenegro_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.35,
+   "seconds": 0.71
+  },
+  {
+   "query": "Is North_Macedonia_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.35,
+   "seconds": 1.324
+  },
+  {
+   "query": "Is Russian_Federation_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 0.724
+  },
+  {
+   "query": "Is San_Marino_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 1.316
+  },
+  {
+   "query": "Is Turkiye_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.35,
+   "seconds": 0.66
+  },
+  {
+   "query": "Is Ukraine_2021 instance of StressedNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 1.367
   },
   {
    "query": "Is Armenia_2021 instance of BasicNeedsNeighbourhood ? >= ",
-   "value": 0.0,
-   "seconds": 3.224
+   "value": 0.04,
+   "seconds": 0.685
   },
   {
    "query": "Is Austria_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.639
+   "seconds": 1.311
   },
   {
    "query": "Is Belgium_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0042,
-   "seconds": 2.665
+   "seconds": 0.74
   },
   {
    "query": "Is Croatia_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.25,
-   "seconds": 2.647
+   "seconds": 1.276
   },
   {
    "query": "Is Czechia_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.695
+   "seconds": 0.739
   },
   {
    "query": "Is Denmark_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 3.196
+   "seconds": 1.247
   },
   {
    "query": "Is Estonia_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.688
+   "seconds": 1.313
   },
   {
    "query": "Is Finland_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.733
+   "seconds": 0.684
   },
   {
    "query": "Is France_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.2417,
-   "seconds": 2.574
+   "seconds": 1.376
   },
   {
    "query": "Is Germany_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0042,
-   "seconds": 2.545
+   "seconds": 0.687
   },
   {
    "query": "Is Greece_2021 instance of BasicNeedsNeighbourhood ? >= ",
-   "value": 0.0,
-   "seconds": 3.149
+   "value": 0.0333,
+   "seconds": 1.378
   },
   {
    "query": "Is Ireland_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.65
+   "seconds": 0.674
   },
   {
    "query": "Is Israel_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.577
+   "seconds": 1.32
   },
   {
    "query": "Is Italy_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0042,
-   "seconds": 2.538
+   "seconds": 0.706
   },
   {
    "query": "Is Latvia_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.515
+   "seconds": 1.332
   },
   {
    "query": "Is Lithuania_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.518
+   "seconds": 0.726
   },
   {
    "query": "Is Luxembourg_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0042,
-   "seconds": 3.049
+   "seconds": 1.297
   },
   {
    "query": "Is Netherlands_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.535
+   "seconds": 0.734
   },
   {
    "query": "Is Norway_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.506
+   "seconds": 1.305
   },
   {
    "query": "Is Poland_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 3.078
+   "seconds": 0.751
   },
   {
    "query": "Is Portugal_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.2417,
-   "seconds": 2.585
+   "seconds": 1.279
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.597
+   "seconds": 0.723
   },
   {
    "query": "Is Romania_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.25,
-   "seconds": 2.579
+   "seconds": 1.308
   },
   {
    "query": "Is Serbia_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.1667,
-   "seconds": 2.534
+   "seconds": 0.769
   },
   {
    "query": "Is Slovakia_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 3.082
+   "seconds": 1.332
   },
   {
    "query": "Is Slovenia_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.1667,
-   "seconds": 2.569
+   "seconds": 0.736
   },
   {
    "query": "Is Spain_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0042,
-   "seconds": 2.549
+   "seconds": 1.306
   },
   {
    "query": "Is Sweden_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.54
+   "seconds": 0.699
   },
   {
    "query": "Is Switzerland_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0042,
-   "seconds": 2.545
+   "seconds": 1.349
   },
   {
    "query": "Is United_Kingdom_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 2.538
+   "seconds": 0.666
   },
   {
    "query": "Is United_States_2021 instance of BasicNeedsNeighbourhood ? >= ",
    "value": 0.0,
-   "seconds": 3.051
+   "seconds": 1.338
+  },
+  {
+   "query": "Is Albania_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.25,
+   "seconds": 0.659
+  },
+  {
+   "query": "Is Andorra_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.2417,
+   "seconds": 1.34
+  },
+  {
+   "query": "Is Azerbaijan_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.04,
+   "seconds": 0.7
+  },
+  {
+   "query": "Is Belarus_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 1.33
+  },
+  {
+   "query": "Is Bosnia_and_Herzegovina_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.25,
+   "seconds": 0.71
+  },
+  {
+   "query": "Is Bulgaria_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.25,
+   "seconds": 1.306
+  },
+  {
+   "query": "Is Canada_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 0.728
+  },
+  {
+   "query": "Is Georgia_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 1.285
+  },
+  {
+   "query": "Is Hungary_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.25,
+   "seconds": 0.763
+  },
+  {
+   "query": "Is Liechtenstein_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 1.292
+  },
+  {
+   "query": "Is Monaco_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.0042,
+   "seconds": 0.725
+  },
+  {
+   "query": "Is Montenegro_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.25,
+   "seconds": 1.311
+  },
+  {
+   "query": "Is North_Macedonia_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.25,
+   "seconds": 0.744
+  },
+  {
+   "query": "Is Russian_Federation_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.04,
+   "seconds": 1.328
+  },
+  {
+   "query": "Is San_Marino_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 0.711
+  },
+  {
+   "query": "Is Turkiye_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.25,
+   "seconds": 1.368
+  },
+  {
+   "query": "Is Ukraine_2021 instance of BasicNeedsNeighbourhood ? >= ",
+   "value": 0.0,
+   "seconds": 0.769
+  },
+  {
+   "query": "Is Armenia_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.308
+  },
+  {
+   "query": "Is Austria_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.661
+  },
+  {
+   "query": "Is Belgium_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.338
+  },
+  {
+   "query": "Is Croatia_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.1667,
+   "seconds": 0.641
+  },
+  {
+   "query": "Is Czechia_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.306
+  },
+  {
+   "query": "Is Denmark_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.704
+  },
+  {
+   "query": "Is Estonia_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.301
+  },
+  {
+   "query": "Is Finland_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.705
+  },
+  {
+   "query": "Is France_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0042,
+   "seconds": 1.28
+  },
+  {
+   "query": "Is Germany_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.723
+  },
+  {
+   "query": "Is Greece_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.25,
+   "seconds": 1.29
+  },
+  {
+   "query": "Is Ireland_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.721
+  },
+  {
+   "query": "Is Israel_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.281
+  },
+  {
+   "query": "Is Italy_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.717
+  },
+  {
+   "query": "Is Latvia_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.249
+  },
+  {
+   "query": "Is Lithuania_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.756
+  },
+  {
+   "query": "Is Luxembourg_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.272
+  },
+  {
+   "query": "Is Netherlands_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.739
+  },
+  {
+   "query": "Is Norway_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.284
+  },
+  {
+   "query": "Is Poland_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.742
+  },
+  {
+   "query": "Is Portugal_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.286
+  },
+  {
+   "query": "Is Republic_of_Moldova_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.689
+  },
+  {
+   "query": "Is Romania_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.329
+  },
+  {
+   "query": "Is Serbia_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.25,
+   "seconds": 0.671
+  },
+  {
+   "query": "Is Slovakia_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.346
+  },
+  {
+   "query": "Is Slovenia_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.648
+  },
+  {
+   "query": "Is Spain_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.2417,
+   "seconds": 1.337
+  },
+  {
+   "query": "Is Sweden_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.661
+  },
+  {
+   "query": "Is Switzerland_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.362
+  },
+  {
+   "query": "Is United_Kingdom_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.65
+  },
+  {
+   "query": "Is United_States_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.709
+  },
+  {
+   "query": "Is Albania_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.29
+  },
+  {
+   "query": "Is Andorra_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.315
+  },
+  {
+   "query": "Is Azerbaijan_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.72
+  },
+  {
+   "query": "Is Belarus_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.296
+  },
+  {
+   "query": "Is Bosnia_and_Herzegovina_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.74
+  },
+  {
+   "query": "Is Bulgaria_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0333,
+   "seconds": 1.275
+  },
+  {
+   "query": "Is Canada_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.713
+  },
+  {
+   "query": "Is Georgia_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.04,
+   "seconds": 1.27
+  },
+  {
+   "query": "Is Hungary_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.724
+  },
+  {
+   "query": "Is Liechtenstein_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.26
+  },
+  {
+   "query": "Is Monaco_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.7
+  },
+  {
+   "query": "Is Montenegro_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.255
+  },
+  {
+   "query": "Is North_Macedonia_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.688
+  },
+  {
+   "query": "Is Russian_Federation_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.323
+  },
+  {
+   "query": "Is San_Marino_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.637
+  },
+  {
+   "query": "Is Turkiye_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 1.357
+  },
+  {
+   "query": "Is Ukraine_2021 instance of BasicNeedsStress ? >= ",
+   "value": 0.0,
+   "seconds": 0.661
   },
   {
    "query": "Is Armenia_2021 instance of LandReachableStress ? >= ",
    "value": 0.35,
-   "seconds": 2.641
+   "seconds": 1.579
   },
   {
    "query": "Is Italy_2021 instance of LandReachableStress ? >= ",
    "value": 0.35,
-   "seconds": 2.687
+   "seconds": 0.9
   },
   {
    "query": "Is Italy related to France through hasDistance ? >= ",
    "value": 1.0,
-   "seconds": 9.349
+   "seconds": 3.397
   },
   {
    "query": "Is Distance_France_Italy instance of BorderingDistance ? >= ",
    "value": 1.0,
-   "seconds": 2.564
+   "seconds": 0.706
   },
   {
-   "query": "Is Distance_France_Italy instance of ShortDistance ? >= ",
-   "value": 1.0,
-   "seconds": 3.046
-  },
-  {
-   "query": "Is Distance_France_Italy instance of LongDistance ? >= ",
+   "query": "Is Distance_France_Italy instance of ShortDistanceCheck ? >= ",
    "value": 0.0,
-   "seconds": 2.543
+   "seconds": 1.26
+  },
+  {
+   "query": "Is Distance_France_Italy instance of MidDistanceCheck ? >= ",
+   "value": 1.0,
+   "seconds": 1.291
+  },
+  {
+   "query": "Is Distance_France_Italy instance of LongDistanceCheck ? >= ",
+   "value": 0.0,
+   "seconds": 0.689
   }
  ]
 }

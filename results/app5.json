@@ -5,834 +5,834 @@
    "SDF_ext.owl"
   ],
   "individuals": 278,
-  "triples": 12730,
+  "triples": 12664,
   "renamed": {
-   "1.1.1_a_Italy_2021": "1.1.1_(a)_Italy_2021",
-   "1.1.1_a_Greece_2019": "1.1.1_(a)_Greece_2019",
-   "1.1.1_a_Portugal_2019": "1.1.1_(a)_Portugal_2019",
-   "1.1.1_a_Croatia_2022": "1.1.1_(a)_Croatia_2022",
    "1.1.1_a_Greece_2022": "1.1.1_(a)_Greece_2022",
-   "1.1.1_a_Greece_2016": "1.1.1_(a)_Greece_2016",
-   "1.1.1_a_Croatia_2018": "1.1.1_(a)_Croatia_2018",
-   "1.1.1_a_Spain_2023": "1.1.1_(a)_Spain_2023",
-   "1.1.1_a_Croatia_2015": "1.1.1_(a)_Croatia_2015",
-   "1.1.1_a_Greece_2015": "1.1.1_(a)_Greece_2015",
-   "1.1.1_a_Greece_2023": "1.1.1_(a)_Greece_2023",
-   "1.1.1_a_Spain_2021": "1.1.1_(a)_Spain_2021",
-   "1.1.1_a_Greece_2020": "1.1.1_(a)_Greece_2020",
-   "1.1.1_a_Croatia_2017": "1.1.1_(a)_Croatia_2017",
-   "1.1.1_a_Spain_2015": "1.1.1_(a)_Spain_2015",
-   "1.1.1_a_Spain_2022": "1.1.1_(a)_Spain_2022",
-   "1.1.1_a_Croatia_2023": "1.1.1_(a)_Croatia_2023",
-   "1.1.1_a_Croatia_2019": "1.1.1_(a)_Croatia_2019",
    "1.1.1_a_Croatia_2021": "1.1.1_(a)_Croatia_2021",
-   "1.1.1_a_Greece_2018": "1.1.1_(a)_Greece_2018",
-   "1.1.1_a_Spain_2019": "1.1.1_(a)_Spain_2019",
-   "1.1.1_a_Portugal_2018": "1.1.1_(a)_Portugal_2018",
-   "1.1.1_a_Spain_2017": "1.1.1_(a)_Spain_2017",
+   "1.1.1_a_Spain_2021": "1.1.1_(a)_Spain_2021",
    "1.1.1_a_Croatia_2020": "1.1.1_(a)_Croatia_2020",
-   "1.1.1_a_Portugal_2017": "1.1.1_(a)_Portugal_2017",
-   "1.1.1_a_Spain_2018": "1.1.1_(a)_Spain_2018",
+   "1.1.1_a_Spain_2015": "1.1.1_(a)_Spain_2015",
+   "1.1.1_a_Greece_2021": "1.1.1_(a)_Greece_2021",
+   "1.1.1_a_Greece_2023": "1.1.1_(a)_Greece_2023",
+   "1.1.1_a_Italy_2021": "1.1.1_(a)_Italy_2021",
+   "1.1.1_a_Spain_2020": "1.1.1_(a)_Spain_2020",
+   "1.1.1_a_Croatia_2019": "1.1.1_(a)_Croatia_2019",
+   "1.1.1_a_Spain_2022": "1.1.1_(a)_Spain_2022",
+   "1.1.1_a_Portugal_2019": "1.1.1_(a)_Portugal_2019",
+   "1.1.1_a_Italy_2022": "1.1.1_(a)_Italy_2022",
    "1.1.1_a_Portugal_2022": "1.1.1_(a)_Portugal_2022",
-   "1.1.1_a_Portugal_2015": "1.1.1_(a)_Portugal_2015",
+   "1.1.1_a_Greece_2017": "1.1.1_(a)_Greece_2017",
+   "1.1.1_a_Greece_2019": "1.1.1_(a)_Greece_2019",
+   "1.1.1_a_Spain_2016": "1.1.1_(a)_Spain_2016",
+   "1.1.1_a_Portugal_2023": "1.1.1_(a)_Portugal_2023",
+   "1.1.1_a_Spain_2017": "1.1.1_(a)_Spain_2017",
+   "1.1.1_a_Croatia_2015": "1.1.1_(a)_Croatia_2015",
+   "1.1.1_a_Croatia_2016": "1.1.1_(a)_Croatia_2016",
+   "1.1.1_a_Croatia_2023": "1.1.1_(a)_Croatia_2023",
+   "1.1.1_a_Greece_2020": "1.1.1_(a)_Greece_2020",
+   "1.1.1_a_Greece_2018": "1.1.1_(a)_Greece_2018",
    "1.1.1_a_Portugal_2020": "1.1.1_(a)_Portugal_2020",
    "1.1.1_a_Portugal_2016": "1.1.1_(a)_Portugal_2016",
-   "1.1.1_a_Italy_2022": "1.1.1_(a)_Italy_2022",
-   "1.1.1_a_Spain_2016": "1.1.1_(a)_Spain_2016",
-   "1.1.1_a_Italy_2023": "1.1.1_(a)_Italy_2023",
-   "1.1.1_a_Greece_2017": "1.1.1_(a)_Greece_2017",
-   "1.1.1_a_Croatia_2016": "1.1.1_(a)_Croatia_2016",
-   "Indicator_1.1.1_a": "Indicator_1.1.1_(a)",
+   "1.1.1_a_Spain_2018": "1.1.1_(a)_Spain_2018",
+   "1.1.1_a_Greece_2015": "1.1.1_(a)_Greece_2015",
    "1.1.1_a_Portugal_2021": "1.1.1_(a)_Portugal_2021",
-   "1.1.1_a_Portugal_2023": "1.1.1_(a)_Portugal_2023",
-   "1.1.1_a_Spain_2020": "1.1.1_(a)_Spain_2020",
-   "1.1.1_a_Greece_2021": "1.1.1_(a)_Greece_2021"
+   "1.1.1_a_Croatia_2022": "1.1.1_(a)_Croatia_2022",
+   "1.1.1_a_Greece_2016": "1.1.1_(a)_Greece_2016",
+   "1.1.1_a_Croatia_2017": "1.1.1_(a)_Croatia_2017",
+   "1.1.1_a_Portugal_2015": "1.1.1_(a)_Portugal_2015",
+   "1.1.1_a_Portugal_2017": "1.1.1_(a)_Portugal_2017",
+   "Indicator_1.1.1_a": "Indicator_1.1.1_(a)",
+   "1.1.1_a_Spain_2019": "1.1.1_(a)_Spain_2019",
+   "1.1.1_a_Croatia_2018": "1.1.1_(a)_Croatia_2018",
+   "1.1.1_a_Italy_2023": "1.1.1_(a)_Italy_2023",
+   "1.1.1_a_Spain_2023": "1.1.1_(a)_Spain_2023",
+   "1.1.1_a_Portugal_2018": "1.1.1_(a)_Portugal_2018"
   },
-  "slice_seconds": 0.6,
-  "owl2fdl_seconds": 178.52,
-  "kb_lines": 2609
+  "slice_seconds": 0.95,
+  "owl2fdl_seconds": 209.43,
+  "kb_lines": 3382
  },
- "parse_seconds": 0.03,
+ "parse_seconds": 0.05,
  "results": [
   {
    "query": "Is Croatia_2015 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 6.56
+   "seconds": 1.088
   },
   {
    "query": "Is Croatia_2015 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.69,
-   "seconds": 2.82
+   "value": 0.57,
+   "seconds": 0.786
   },
   {
    "query": "Is Croatia_2015 instance of JoblessGrowth ? >= ",
-   "value": 0.8,
-   "seconds": 3.305
+   "value": 0.4,
+   "seconds": 0.424
   },
   {
    "query": "Is Croatia_2015 instance of Recovery ? >= ",
-   "value": 0.34,
-   "seconds": 2.892
+   "value": 0.22,
+   "seconds": 0.779
   },
   {
    "query": "Is Greece_2015 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.857
+   "seconds": 0.426
   },
   {
    "query": "Is Greece_2015 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.48,
-   "seconds": 3.356
+   "value": 0.45,
+   "seconds": 0.426
   },
   {
    "query": "Is Greece_2015 instance of JoblessGrowth ? >= ",
-   "value": 0.1,
-   "seconds": 2.88
+   "value": 0.0,
+   "seconds": 0.754
   },
   {
    "query": "Is Greece_2015 instance of Recovery ? >= ",
-   "value": 0.13,
-   "seconds": 2.93
+   "value": 0.1,
+   "seconds": 0.405
   },
   {
    "query": "Is Portugal_2015 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 3.365
+   "seconds": 0.78
   },
   {
    "query": "Is Portugal_2015 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.5925,
-   "seconds": 2.902
+   "value": 0.45,
+   "seconds": 0.42
   },
   {
    "query": "Is Portugal_2015 instance of JoblessGrowth ? >= ",
-   "value": 0.475,
-   "seconds": 2.884
+   "value": 0.0,
+   "seconds": 0.838
   },
   {
    "query": "Is Portugal_2015 instance of Recovery ? >= ",
-   "value": 0.2425,
-   "seconds": 2.946
+   "value": 0.1,
+   "seconds": 0.428
   },
   {
    "query": "Is Spain_2015 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 3.363
+   "seconds": 0.8
   },
   {
    "query": "Is Spain_2015 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.75,
-   "seconds": 2.977
+   "value": 0.66,
+   "seconds": 0.42
   },
   {
    "query": "Is Spain_2015 instance of JoblessGrowth ? >= ",
-   "value": 1.0,
-   "seconds": 3.458
+   "value": 0.7,
+   "seconds": 0.761
   },
   {
    "query": "Is Spain_2015 instance of Recovery ? >= ",
-   "value": 0.4,
-   "seconds": 2.95
+   "value": 0.31,
+   "seconds": 0.433
   },
   {
    "query": "Is Croatia_2016 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.848
+   "seconds": 0.786
   },
   {
    "query": "Is Croatia_2016 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.75,
-   "seconds": 3.374
+   "value": 0.71,
+   "seconds": 0.406
   },
   {
    "query": "Is Croatia_2016 instance of JoblessGrowth ? >= ",
-   "value": 1.0,
-   "seconds": 2.971
+   "value": 0.8667,
+   "seconds": 0.4
   },
   {
    "query": "Is Croatia_2016 instance of Recovery ? >= ",
-   "value": 0.4,
-   "seconds": 2.833
+   "value": 0.36,
+   "seconds": 0.779
   },
   {
    "query": "Is Greece_2016 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 3.758
+   "seconds": 0.426
   },
   {
    "query": "Is Greece_2016 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.48,
-   "seconds": 2.922
+   "value": 0.45,
+   "seconds": 0.749
   },
   {
    "query": "Is Greece_2016 instance of JoblessGrowth ? >= ",
-   "value": 0.1,
-   "seconds": 2.838
+   "value": 0.0,
+   "seconds": 0.432
   },
   {
    "query": "Is Greece_2016 instance of Recovery ? >= ",
-   "value": 0.13,
-   "seconds": 3.515
+   "value": 0.1,
+   "seconds": 0.808
   },
   {
    "query": "Is Portugal_2016 instance of EconomicStress ? >= ",
    "value": 0.2508,
-   "seconds": 2.924
+   "seconds": 0.4
   },
   {
    "query": "Is Portugal_2016 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.615,
-   "seconds": 2.826
+   "value": 0.47,
+   "seconds": 0.805
   },
   {
    "query": "Is Portugal_2016 instance of JoblessGrowth ? >= ",
-   "value": 0.2667,
-   "seconds": 3.317
+   "value": 0.0,
+   "seconds": 0.427
   },
   {
    "query": "Is Portugal_2016 instance of Recovery ? >= ",
-   "value": 0.3642,
-   "seconds": 2.855
+   "value": 0.2192,
+   "seconds": 0.773
   },
   {
    "query": "Is Spain_2016 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 3.366
+   "seconds": 0.464
   },
   {
    "query": "Is Spain_2016 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.66,
-   "seconds": 2.897
+   "value": 0.53,
+   "seconds": 0.429
   },
   {
    "query": "Is Spain_2016 instance of JoblessGrowth ? >= ",
-   "value": 0.7,
-   "seconds": 2.824
+   "value": 0.2667,
+   "seconds": 0.805
   },
   {
    "query": "Is Spain_2016 instance of Recovery ? >= ",
-   "value": 0.31,
-   "seconds": 3.547
+   "value": 0.18,
+   "seconds": 0.407
   },
   {
    "query": "Is Croatia_2017 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.916
+   "seconds": 0.791
   },
   {
    "query": "Is Croatia_2017 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.75,
-   "seconds": 3.775
+   "value": 0.72,
+   "seconds": 0.466
   },
   {
    "query": "Is Croatia_2017 instance of JoblessGrowth ? >= ",
-   "value": 1.0,
-   "seconds": 3.212
+   "value": 0.9,
+   "seconds": 0.773
   },
   {
    "query": "Is Croatia_2017 instance of Recovery ? >= ",
-   "value": 0.4,
-   "seconds": 2.856
+   "value": 0.37,
+   "seconds": 0.412
   },
   {
    "query": "Is Greece_2017 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 3.018
+   "seconds": 0.827
   },
   {
    "query": "Is Greece_2017 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.5775,
-   "seconds": 3.457
+   "value": 0.45,
+   "seconds": 0.43
   },
   {
    "query": "Is Greece_2017 instance of JoblessGrowth ? >= ",
-   "value": 0.425,
-   "seconds": 2.984
+   "value": 0.0,
+   "seconds": 0.398
   },
   {
    "query": "Is Greece_2017 instance of Recovery ? >= ",
-   "value": 0.2275,
-   "seconds": 3.433
+   "value": 0.1,
+   "seconds": 0.811
   },
   {
    "query": "Is Portugal_2017 instance of EconomicStress ? >= ",
    "value": 0.105,
-   "seconds": 2.922
+   "seconds": 0.434
   },
   {
    "query": "Is Portugal_2017 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.7125,
-   "seconds": 2.902
+   "value": 0.6,
+   "seconds": 0.771
   },
   {
    "query": "Is Portugal_2017 instance of JoblessGrowth ? >= ",
-   "value": 0.175,
-   "seconds": 3.5
+   "value": 0.0,
+   "seconds": 0.39
   },
   {
    "query": "Is Portugal_2017 instance of Recovery ? >= ",
-   "value": 0.6075,
-   "seconds": 2.936
+   "value": 0.495,
+   "seconds": 0.783
   },
   {
    "query": "Is Spain_2017 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.928
+   "seconds": 0.43
   },
   {
    "query": "Is Spain_2017 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.645,
-   "seconds": 3.331
+   "value": 0.51,
+   "seconds": 0.748
   },
   {
    "query": "Is Spain_2017 instance of JoblessGrowth ? >= ",
-   "value": 0.65,
-   "seconds": 2.881
+   "value": 0.2,
+   "seconds": 0.415
   },
   {
    "query": "Is Spain_2017 instance of Recovery ? >= ",
-   "value": 0.295,
-   "seconds": 3.43
+   "value": 0.16,
+   "seconds": 0.78
   },
   {
    "query": "Is Croatia_2018 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.923
+   "seconds": 0.422
   },
   {
    "query": "Is Croatia_2018 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.75,
-   "seconds": 2.877
+   "value": 0.68,
+   "seconds": 0.759
   },
   {
    "query": "Is Croatia_2018 instance of JoblessGrowth ? >= ",
-   "value": 1.0,
-   "seconds": 3.344
+   "value": 0.7667,
+   "seconds": 0.421
   },
   {
    "query": "Is Croatia_2018 instance of Recovery ? >= ",
-   "value": 0.4,
-   "seconds": 2.956
+   "value": 0.33,
+   "seconds": 0.428
   },
   {
    "query": "Is Greece_2018 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.961
+   "seconds": 0.74
   },
   {
    "query": "Is Greece_2018 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.6225,
-   "seconds": 3.564
+   "value": 0.48,
+   "seconds": 0.396
   },
   {
    "query": "Is Greece_2018 instance of JoblessGrowth ? >= ",
-   "value": 0.575,
-   "seconds": 2.897
+   "value": 0.1,
+   "seconds": 0.785
   },
   {
    "query": "Is Greece_2018 instance of Recovery ? >= ",
-   "value": 0.2725,
-   "seconds": 2.919
+   "value": 0.13,
+   "seconds": 0.426
   },
   {
    "query": "Is Portugal_2018 instance of EconomicStress ? >= ",
    "value": 0.0233,
-   "seconds": 3.407
+   "seconds": 0.749
   },
   {
    "query": "Is Portugal_2018 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.675,
-   "seconds": 2.962
+   "value": 0.55,
+   "seconds": 0.43
   },
   {
    "query": "Is Portugal_2018 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 2.897
+   "seconds": 0.784
   },
   {
    "query": "Is Portugal_2018 instance of Recovery ? >= ",
-   "value": 0.6517,
-   "seconds": 3.367
+   "value": 0.5267,
+   "seconds": 0.406
   },
   {
    "query": "Is Spain_2018 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.927
+   "seconds": 0.399
   },
   {
    "query": "Is Spain_2018 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.5925,
-   "seconds": 2.866
+   "value": 0.45,
+   "seconds": 0.773
   },
   {
    "query": "Is Spain_2018 instance of JoblessGrowth ? >= ",
-   "value": 0.475,
-   "seconds": 3.319
+   "value": 0.0,
+   "seconds": 0.432
   },
   {
    "query": "Is Spain_2018 instance of Recovery ? >= ",
-   "value": 0.2425,
-   "seconds": 2.866
+   "value": 0.1,
+   "seconds": 0.741
   },
   {
    "query": "Is Croatia_2019 instance of EconomicStress ? >= ",
    "value": 0.2275,
-   "seconds": 3.416
+   "seconds": 0.423
   },
   {
    "query": "Is Croatia_2019 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.75,
-   "seconds": 2.954
+   "value": 0.66,
+   "seconds": 0.801
   },
   {
    "query": "Is Croatia_2019 instance of JoblessGrowth ? >= ",
-   "value": 0.65,
-   "seconds": 2.8
+   "value": 0.35,
+   "seconds": 0.414
   },
   {
    "query": "Is Croatia_2019 instance of Recovery ? >= ",
-   "value": 0.5225,
-   "seconds": 3.416
+   "value": 0.4325,
+   "seconds": 0.753
   },
   {
    "query": "Is Greece_2019 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.857
+   "seconds": 0.424
   },
   {
    "query": "Is Greece_2019 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.63,
-   "seconds": 2.933
+   "value": 0.49,
+   "seconds": 0.787
   },
   {
    "query": "Is Greece_2019 instance of JoblessGrowth ? >= ",
-   "value": 0.6,
-   "seconds": 3.504
+   "value": 0.1333,
+   "seconds": 0.389
   },
   {
    "query": "Is Greece_2019 instance of Recovery ? >= ",
-   "value": 0.28,
-   "seconds": 2.944
+   "value": 0.14,
+   "seconds": 0.827
   },
   {
    "query": "Is Portugal_2019 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 3.38
+   "seconds": 0.425
   },
   {
    "query": "Is Portugal_2019 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.645,
-   "seconds": 2.924
+   "value": 0.51,
+   "seconds": 0.427
   },
   {
    "query": "Is Portugal_2019 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 2.872
+   "seconds": 0.739
   },
   {
    "query": "Is Portugal_2019 instance of Recovery ? >= ",
-   "value": 0.645,
-   "seconds": 3.491
+   "value": 0.51,
+   "seconds": 0.425
   },
   {
    "query": "Is Spain_2019 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.957
+   "seconds": 0.776
   },
   {
    "query": "Is Spain_2019 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.54,
-   "seconds": 2.966
+   "value": 0.45,
+   "seconds": 0.4
   },
   {
    "query": "Is Spain_2019 instance of JoblessGrowth ? >= ",
-   "value": 0.3,
-   "seconds": 3.427
+   "value": 0.0,
+   "seconds": 0.788
   },
   {
    "query": "Is Spain_2019 instance of Recovery ? >= ",
-   "value": 0.19,
-   "seconds": 2.886
+   "value": 0.1,
+   "seconds": 0.425
   },
   {
    "query": "Is Croatia_2020 instance of EconomicStress ? >= ",
-   "value": 0.654,
-   "seconds": 2.94
+   "value": 0.75,
+   "seconds": 0.772
   },
   {
    "query": "Is Croatia_2020 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.45,
-   "seconds": 3.384
+   "seconds": 0.438
   },
   {
    "query": "Is Croatia_2020 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 2.904
+   "seconds": 0.434
   },
   {
    "query": "Is Croatia_2020 instance of Recovery ? >= ",
    "value": 0.0,
-   "seconds": 2.858
+   "seconds": 0.794
   },
   {
    "query": "Is Greece_2020 instance of EconomicStress ? >= ",
-   "value": 0.71,
-   "seconds": 3.358
+   "value": 0.75,
+   "seconds": 0.413
   },
   {
    "query": "Is Greece_2020 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.45,
-   "seconds": 2.872
+   "seconds": 0.778
   },
   {
    "query": "Is Greece_2020 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 2.839
+   "seconds": 0.444
   },
   {
    "query": "Is Greece_2020 instance of Recovery ? >= ",
    "value": 0.0,
-   "seconds": 3.353
+   "seconds": 0.804
   },
   {
    "query": "Is Portugal_2020 instance of EconomicStress ? >= ",
-   "value": 0.4118,
-   "seconds": 2.907
+   "value": 0.4758,
+   "seconds": 0.404
   },
   {
    "query": "Is Portugal_2020 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.45,
-   "seconds": 2.868
+   "seconds": 0.8
   },
   {
    "query": "Is Portugal_2020 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 3.398
+   "seconds": 0.431
   },
   {
    "query": "Is Portugal_2020 instance of Recovery ? >= ",
-   "value": 0.0382,
-   "seconds": 2.849
+   "value": 0.0,
+   "seconds": 0.778
   },
   {
    "query": "Is Spain_2020 instance of EconomicStress ? >= ",
    "value": 0.75,
-   "seconds": 3.342
+   "seconds": 0.427
   },
   {
    "query": "Is Spain_2020 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.45,
-   "seconds": 2.87
+   "seconds": 0.803
   },
   {
    "query": "Is Spain_2020 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 2.857
+   "seconds": 0.41
   },
   {
    "query": "Is Spain_2020 instance of Recovery ? >= ",
    "value": 0.0,
-   "seconds": 3.356
+   "seconds": 0.759
   },
   {
    "query": "Is Croatia_2021 instance of EconomicStress ? >= ",
    "value": 0.2333,
-   "seconds": 2.855
+   "seconds": 0.426
   },
   {
    "query": "Is Croatia_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.412
+   "seconds": 0.438
   },
   {
    "query": "Is Croatia_2021 instance of JoblessGrowth ? >= ",
    "value": 0.6667,
-   "seconds": 2.985
+   "seconds": 0.743
   },
   {
    "query": "Is Croatia_2021 instance of Recovery ? >= ",
    "value": 0.5167,
-   "seconds": 2.99
+   "seconds": 0.403
   },
   {
    "query": "Is Greece_2021 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.846
+   "seconds": 0.782
   },
   {
    "query": "Is Greece_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.371
+   "seconds": 0.429
   },
   {
    "query": "Is Greece_2021 instance of JoblessGrowth ? >= ",
    "value": 1.0,
-   "seconds": 2.863
+   "seconds": 0.759
   },
   {
    "query": "Is Greece_2021 instance of Recovery ? >= ",
    "value": 0.4,
-   "seconds": 2.894
+   "seconds": 0.45
   },
   {
    "query": "Is Italy_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 3.32
+   "seconds": 0.787
   },
   {
    "query": "Is Italy_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.788
+   "seconds": 0.41
   },
   {
    "query": "Is Italy_2021 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 3.3
+   "seconds": 0.396
   },
   {
    "query": "Is Italy_2021 instance of Recovery ? >= ",
    "value": 0.75,
-   "seconds": 3.108
+   "seconds": 0.791
   },
   {
    "query": "Is Portugal_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 3.404
+   "seconds": 0.433
   },
   {
    "query": "Is Portugal_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.932
+   "seconds": 0.784
   },
   {
    "query": "Is Portugal_2021 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 3.078
+   "seconds": 0.453
   },
   {
    "query": "Is Portugal_2021 instance of Recovery ? >= ",
    "value": 0.75,
-   "seconds": 2.886
+   "seconds": 0.795
   },
   {
    "query": "Is Spain_2021 instance of EconomicStress ? >= ",
    "value": 0.3383,
-   "seconds": 3.475
+   "seconds": 0.42
   },
   {
    "query": "Is Spain_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.99
+   "seconds": 0.774
   },
   {
    "query": "Is Spain_2021 instance of JoblessGrowth ? >= ",
    "value": 0.9667,
-   "seconds": 2.998
+   "seconds": 0.447
   },
   {
    "query": "Is Spain_2021 instance of Recovery ? >= ",
    "value": 0.4117,
-   "seconds": 3.457
+   "seconds": 0.795
   },
   {
    "query": "Is Croatia_2022 instance of EconomicStress ? >= ",
    "value": 0.0467,
-   "seconds": 2.956
+   "seconds": 0.411
   },
   {
    "query": "Is Croatia_2022 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.432
+   "seconds": 0.436
   },
   {
    "query": "Is Croatia_2022 instance of JoblessGrowth ? >= ",
    "value": 0.1333,
-   "seconds": 3.015
+   "seconds": 0.794
   },
   {
    "query": "Is Croatia_2022 instance of Recovery ? >= ",
    "value": 0.7033,
-   "seconds": 2.953
+   "seconds": 0.41
   },
   {
    "query": "Is Greece_2022 instance of EconomicStress ? >= ",
    "value": 0.245,
-   "seconds": 3.436
+   "seconds": 0.823
   },
   {
    "query": "Is Greece_2022 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.911
+   "seconds": 0.454
   },
   {
    "query": "Is Greece_2022 instance of JoblessGrowth ? >= ",
    "value": 0.7,
-   "seconds": 2.95
+   "seconds": 0.784
   },
   {
    "query": "Is Greece_2022 instance of Recovery ? >= ",
    "value": 0.505,
-   "seconds": 3.461
+   "seconds": 0.441
   },
   {
    "query": "Is Italy_2022 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.911
+   "seconds": 0.857
   },
   {
    "query": "Is Italy_2022 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.843
+   "seconds": 0.439
   },
   {
    "query": "Is Italy_2022 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 3.479
+   "seconds": 0.879
   },
   {
    "query": "Is Italy_2022 instance of Recovery ? >= ",
    "value": 0.75,
-   "seconds": 3.006
+   "seconds": 0.481
   },
   {
    "query": "Is Portugal_2022 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.885
+   "seconds": 0.853
   },
   {
    "query": "Is Portugal_2022 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.727
+   "seconds": 0.408
   },
   {
    "query": "Is Portugal_2022 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 3.095
+   "seconds": 0.434
   },
   {
    "query": "Is Portugal_2022 instance of Recovery ? >= ",
    "value": 0.75,
-   "seconds": 3.199
+   "seconds": 0.794
   },
   {
    "query": "Is Spain_2022 instance of EconomicStress ? >= ",
    "value": 0.21,
-   "seconds": 3.995
+   "seconds": 0.396
   },
   {
    "query": "Is Spain_2022 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.303
+   "seconds": 0.803
   },
   {
    "query": "Is Spain_2022 instance of JoblessGrowth ? >= ",
    "value": 0.6,
-   "seconds": 3.589
+   "seconds": 0.453
   },
   {
    "query": "Is Spain_2022 instance of Recovery ? >= ",
    "value": 0.54,
-   "seconds": 3.129
+   "seconds": 0.781
   },
   {
    "query": "Is Croatia_2023 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 3.038
+   "seconds": 0.552
   },
   {
    "query": "Is Croatia_2023 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.72,
-   "seconds": 3.114
+   "value": 0.61,
+   "seconds": 0.84
   },
   {
    "query": "Is Croatia_2023 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 3.568
+   "seconds": 0.433
   },
   {
    "query": "Is Croatia_2023 instance of Recovery ? >= ",
-   "value": 0.72,
-   "seconds": 3.007
+   "value": 0.61,
+   "seconds": 0.411
   },
   {
    "query": "Is Greece_2023 instance of EconomicStress ? >= ",
    "value": 0.1575,
-   "seconds": 3.408
+   "seconds": 0.791
   },
   {
    "query": "Is Greece_2023 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.75,
-   "seconds": 3.019
+   "value": 0.65,
+   "seconds": 0.444
   },
   {
    "query": "Is Greece_2023 instance of JoblessGrowth ? >= ",
-   "value": 0.45,
-   "seconds": 3.159
+   "value": 0.1167,
+   "seconds": 0.795
   },
   {
    "query": "Is Greece_2023 instance of Recovery ? >= ",
-   "value": 0.5925,
-   "seconds": 4.13
+   "value": 0.4925,
+   "seconds": 0.407
   },
   {
    "query": "Is Italy_2023 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 3.202
+   "seconds": 0.788
   },
   {
    "query": "Is Italy_2023 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.54,
-   "seconds": 3.821
+   "value": 0.45,
+   "seconds": 0.425
   },
   {
    "query": "Is Italy_2023 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 3.166
+   "seconds": 0.736
   },
   {
    "query": "Is Italy_2023 instance of Recovery ? >= ",
-   "value": 0.54,
-   "seconds": 3.141
+   "value": 0.45,
+   "seconds": 0.423
   },
   {
    "query": "Is Portugal_2023 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 3.579
+   "seconds": 0.863
   },
   {
    "query": "Is Portugal_2023 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.675,
-   "seconds": 2.991
+   "value": 0.55,
+   "seconds": 0.427
   },
   {
    "query": "Is Portugal_2023 instance of JoblessGrowth ? >= ",
    "value": 0.0,
-   "seconds": 3.021
+   "seconds": 0.808
   },
   {
    "query": "Is Portugal_2023 instance of Recovery ? >= ",
-   "value": 0.675,
-   "seconds": 3.499
+   "value": 0.55,
+   "seconds": 0.447
   },
   {
    "query": "Is Spain_2023 instance of EconomicStress ? >= ",
    "value": 0.245,
-   "seconds": 3.014
+   "seconds": 0.425
   },
   {
    "query": "Is Spain_2023 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.6375,
-   "seconds": 2.855
+   "value": 0.5,
+   "seconds": 0.786
   },
   {
    "query": "Is Spain_2023 instance of JoblessGrowth ? >= ",
-   "value": 0.325,
-   "seconds": 3.35
+   "value": 0.0,
+   "seconds": 0.423
   },
   {
    "query": "Is Spain_2023 instance of Recovery ? >= ",
-   "value": 0.3925,
-   "seconds": 2.849
+   "value": 0.255,
+   "seconds": 0.785
   }
  ]
 }

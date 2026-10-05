@@ -1,0 +1,22 @@
+\begin{tabularx}{\textwidth}{lCCCl}
+\toprule
+\textbf{Snapshot} & \textbf{ES (own)} & \textbf{ES (neighbourhood)} & \textbf{BNS (neighbourhood)} & \textbf{Most stressed neighbour}\\
+\midrule
+Romania 2021 & 0.000 & 0.350 & 0.250 & Serbia\\
+Croatia 2021 & 0.233 & 0.350 & 0.250 & Serbia\\
+Portugal 2021 & 0.000 & 0.338 & 0.242 & Spain\\
+France 2021 & 0.006 & 0.338 & 0.242 & Spain\\
+Slovenia 2021 & 0.000 & 0.233 & 0.167 & Croatia\\
+Serbia 2021 & 0.350 & 0.233 & 0.167 & Croatia\\
+Greece 2021 & 0.350 & 0.047 & 0.033 & Bulgaria\\
+Switzerland 2021 & 0.000 & 0.008 & 0.004 & Liechtenstein\\
+Austria 2021 & 0.000 & 0.008 & 0.000 & Liechtenstein\\
+Spain 2021 & 0.338 & 0.006 & 0.004 & France\\
+Belgium 2021 & 0.000 & 0.006 & 0.004 & France\\
+Germany 2021 & 0.000 & 0.006 & 0.004 & France\\
+Italy 2021 & 0.000 & 0.006 & 0.004 & France\\
+Luxembourg 2021 & 0.000 & 0.006 & 0.004 & France\\
+Armenia 2021 & 0.000 & 0.000 & 0.040 & Georgia (BNS)\\
+\bottomrule
+\end{tabularx}
+% crisp checks: Is Armenia_2021 instance of LandReachableStress ? >=  -> 0.35; Is Italy_2021 instance of LandReachableStress ? >=  -> 0.35; Is Italy related to France through hasDistance ? >=  -> 1.0; Is Distance_France_Italy instance of BorderingDistance ? >=  -> 1.0; Is Distance_France_Italy instance of ShortDistanceCheck ? >=  -> 0.0; Is Distance_France_Italy instance of MidDistanceCheck ? >=  -> 1.0; Is Distance_France_Italy instance of LongDistanceCheck ? >=  -> 0.0

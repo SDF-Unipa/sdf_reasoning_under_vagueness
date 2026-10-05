@@ -4,1288 +4,1288 @@
   "schema_files": [
    "SDF_ext.owl"
   ],
-  "individuals": 2616,
-  "triples": 33953,
+  "individuals": 2695,
+  "triples": 34654,
   "renamed": {
-   "1.1.1_a_Finland_2021": "1.1.1_(a)_Finland_2021",
-   "1.1.1_a_Lithuania_2021": "1.1.1_(a)_Lithuania_2021",
-   "1.1.1_a_Norway_2021": "1.1.1_(a)_Norway_2021",
-   "1.1.1_a_Portugal_2021": "1.1.1_(a)_Portugal_2021",
    "1.1.1_a_Czechia_2021": "1.1.1_(a)_Czechia_2021",
-   "1.1.1_a_Spain_2021": "1.1.1_(a)_Spain_2021",
-   "1.1.1_a_Austria_2021": "1.1.1_(a)_Austria_2021",
-   "1.1.1_a_Poland_2021": "1.1.1_(a)_Poland_2021",
-   "1.1.1_a_Luxembourg_2021": "1.1.1_(a)_Luxembourg_2021",
-   "1.1.1_a_Sweden_2021": "1.1.1_(a)_Sweden_2021",
-   "1.1.1_a_Netherlands_2021": "1.1.1_(a)_Netherlands_2021",
-   "1.1.1_a_Switzerland_2021": "1.1.1_(a)_Switzerland_2021",
-   "1.1.1_a_Denmark_2021": "1.1.1_(a)_Denmark_2021",
-   "1.1.1_a_Serbia_2021": "1.1.1_(a)_Serbia_2021",
-   "1.1.1_a_Armenia_2021": "1.1.1_(a)_Armenia_2021",
-   "1.1.1_a_Greece_2021": "1.1.1_(a)_Greece_2021",
-   "1.1.1_a_Latvia_2021": "1.1.1_(a)_Latvia_2021",
-   "1.1.1_a_Israel_2021": "1.1.1_(a)_Israel_2021",
    "1.1.1_a_Italy_2021": "1.1.1_(a)_Italy_2021",
-   "1.1.1_a_United_States_2021": "1.1.1_(a)_United_States_2021",
-   "1.1.1_a_Belgium_2021": "1.1.1_(a)_Belgium_2021",
-   "1.1.1_a_France_2021": "1.1.1_(a)_France_2021",
-   "1.1.1_a_United_Kingdom_2021": "1.1.1_(a)_United_Kingdom_2021",
-   "Indicator_1.1.1_a": "Indicator_1.1.1_(a)",
-   "1.1.1_a_Estonia_2021": "1.1.1_(a)_Estonia_2021",
-   "1.1.1_a_Germany_2021": "1.1.1_(a)_Germany_2021",
-   "1.1.1_a_Slovenia_2021": "1.1.1_(a)_Slovenia_2021",
-   "1.1.1_a_Romania_2021": "1.1.1_(a)_Romania_2021",
-   "1.1.1_a_Croatia_2021": "1.1.1_(a)_Croatia_2021",
-   "1.1.1_a_Slovakia_2021": "1.1.1_(a)_Slovakia_2021",
    "1.1.1_a_Republic_of_Moldova_2021": "1.1.1_(a)_Republic_of_Moldova_2021",
-   "1.1.1_a_Ireland_2021": "1.1.1_(a)_Ireland_2021"
+   "1.1.1_a_Greece_2021": "1.1.1_(a)_Greece_2021",
+   "1.1.1_a_United_Kingdom_2021": "1.1.1_(a)_United_Kingdom_2021",
+   "1.1.1_a_Switzerland_2021": "1.1.1_(a)_Switzerland_2021",
+   "1.1.1_a_Germany_2021": "1.1.1_(a)_Germany_2021",
+   "1.1.1_a_Slovakia_2021": "1.1.1_(a)_Slovakia_2021",
+   "1.1.1_a_Poland_2021": "1.1.1_(a)_Poland_2021",
+   "1.1.1_a_Finland_2021": "1.1.1_(a)_Finland_2021",
+   "1.1.1_a_Norway_2021": "1.1.1_(a)_Norway_2021",
+   "1.1.1_a_Latvia_2021": "1.1.1_(a)_Latvia_2021",
+   "1.1.1_a_Portugal_2021": "1.1.1_(a)_Portugal_2021",
+   "1.1.1_a_Israel_2021": "1.1.1_(a)_Israel_2021",
+   "1.1.1_a_Spain_2021": "1.1.1_(a)_Spain_2021",
+   "1.1.1_a_France_2021": "1.1.1_(a)_France_2021",
+   "1.1.1_a_Serbia_2021": "1.1.1_(a)_Serbia_2021",
+   "1.1.1_a_Austria_2021": "1.1.1_(a)_Austria_2021",
+   "1.1.1_a_Belgium_2021": "1.1.1_(a)_Belgium_2021",
+   "1.1.1_a_Sweden_2021": "1.1.1_(a)_Sweden_2021",
+   "1.1.1_a_United_States_2021": "1.1.1_(a)_United_States_2021",
+   "Indicator_1.1.1_a": "Indicator_1.1.1_(a)",
+   "1.1.1_a_Ireland_2021": "1.1.1_(a)_Ireland_2021",
+   "1.1.1_a_Netherlands_2021": "1.1.1_(a)_Netherlands_2021",
+   "1.1.1_a_Luxembourg_2021": "1.1.1_(a)_Luxembourg_2021",
+   "1.1.1_a_Croatia_2021": "1.1.1_(a)_Croatia_2021",
+   "1.1.1_a_Estonia_2021": "1.1.1_(a)_Estonia_2021",
+   "1.1.1_a_Romania_2021": "1.1.1_(a)_Romania_2021",
+   "1.1.1_a_Slovenia_2021": "1.1.1_(a)_Slovenia_2021",
+   "1.1.1_a_Armenia_2021": "1.1.1_(a)_Armenia_2021",
+   "1.1.1_a_Lithuania_2021": "1.1.1_(a)_Lithuania_2021",
+   "1.1.1_a_Denmark_2021": "1.1.1_(a)_Denmark_2021"
   },
-  "pruned_triples": 23431,
-  "slice_seconds": 2.21,
-  "owl2fdl_seconds": 192.4,
-  "kb_lines": 3003
+  "pruned_triples": 24104,
+  "slice_seconds": 3.05,
+  "owl2fdl_seconds": 225.11,
+  "kb_lines": 3749
  },
- "parse_seconds": 0.12,
+ "parse_seconds": 0.13,
  "results": [
   {
    "query": "Is Armenia_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 5.981
+   "seconds": 1.117
   },
   {
    "query": "Is Armenia_2021 instance of HighIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.611
+   "seconds": 0.849
   },
   {
    "query": "Is Armenia_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.514
+   "seconds": 0.441
   },
   {
    "query": "Is Armenia_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.047
+   "seconds": 0.886
   },
   {
    "query": "Is Armenia_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.7469,
-   "seconds": 2.553
+   "seconds": 0.884
   },
   {
    "query": "Is Armenia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.504
+   "seconds": 0.427
   },
   {
    "query": "Is Armenia_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 3.059
+   "seconds": 0.45
   },
   {
    "query": "Is Armenia_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.587
+   "seconds": 0.852
   },
   {
    "query": "Is Austria_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.577
+   "seconds": 0.847
   },
   {
    "query": "Is Austria_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.055
+   "seconds": 0.445
   },
   {
    "query": "Is Austria_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.627
+   "seconds": 0.449
   },
   {
    "query": "Is Austria_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.601
+   "seconds": 0.829
   },
   {
    "query": "Is Austria_2021 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.75,
-   "seconds": 2.592
+   "value": 0.69,
+   "seconds": 0.414
   },
   {
    "query": "Is Austria_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.575
+   "seconds": 0.843
   },
   {
    "query": "Is Austria_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.063
+   "seconds": 0.455
   },
   {
    "query": "Is Austria_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.607
+   "seconds": 0.811
   },
   {
    "query": "Is Belgium_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.604
+   "seconds": 0.842
   },
   {
    "query": "Is Belgium_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.558
+   "seconds": 0.455
   },
   {
    "query": "Is Belgium_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.036
+   "seconds": 0.434
   },
   {
    "query": "Is Belgium_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.603
+   "seconds": 0.842
   },
   {
    "query": "Is Belgium_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.556
+   "seconds": 0.457
   },
   {
    "query": "Is Belgium_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 3.1
+   "seconds": 0.848
   },
   {
    "query": "Is Belgium_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.736
+   "seconds": 0.879
   },
   {
    "query": "Is Belgium_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 3.28
+   "seconds": 0.494
   },
   {
    "query": "Is Croatia_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.581
+   "seconds": 0.448
   },
   {
    "query": "Is Croatia_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.515
+   "seconds": 0.799
   },
   {
    "query": "Is Croatia_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.033
+   "seconds": 0.453
   },
   {
    "query": "Is Croatia_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.601
+   "seconds": 0.869
   },
   {
    "query": "Is Croatia_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.539
+   "seconds": 0.926
   },
   {
    "query": "Is Croatia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.1333,
-   "seconds": 3.054
+   "seconds": 0.493
   },
   {
    "query": "Is Croatia_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 2.576
+   "seconds": 0.522
   },
   {
    "query": "Is Croatia_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.836
+   "seconds": 1.204
   },
   {
    "query": "Is Czechia_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.344
+   "seconds": 1.235
   },
   {
    "query": "Is Czechia_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.88
+   "seconds": 0.54
   },
   {
    "query": "Is Czechia_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.649
+   "seconds": 0.432
   },
   {
    "query": "Is Czechia_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.04
+   "seconds": 0.876
   },
   {
    "query": "Is Czechia_2021 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.75,
-   "seconds": 2.614
+   "value": 0.67,
+   "seconds": 0.47
   },
   {
    "query": "Is Czechia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.542
+   "seconds": 0.815
   },
   {
    "query": "Is Czechia_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 3.429
+   "seconds": 0.879
   },
   {
    "query": "Is Czechia_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.615
+   "seconds": 0.611
   },
   {
    "query": "Is Denmark_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.594
+   "seconds": 0.425
   },
   {
    "query": "Is Denmark_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.138
+   "seconds": 0.964
   },
   {
    "query": "Is Denmark_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.705
+   "seconds": 0.471
   },
   {
    "query": "Is Denmark_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.561
+   "seconds": 0.83
   },
   {
    "query": "Is Denmark_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.44
+   "seconds": 0.869
   },
   {
    "query": "Is Denmark_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.627
+   "seconds": 0.449
   },
   {
    "query": "Is Denmark_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 2.535
+   "seconds": 0.42
   },
   {
    "query": "Is Denmark_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 3.125
+   "seconds": 0.853
   },
   {
    "query": "Is Estonia_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.576
+   "seconds": 0.886
   },
   {
    "query": "Is Estonia_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.552
+   "seconds": 0.42
   },
   {
    "query": "Is Estonia_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.067
+   "seconds": 0.451
   },
   {
    "query": "Is Estonia_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.59
+   "seconds": 0.872
   },
   {
    "query": "Is Estonia_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.551
+   "seconds": 0.424
   },
   {
    "query": "Is Estonia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 3.028
+   "seconds": 0.847
   },
   {
    "query": "Is Estonia_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.561
+   "seconds": 0.891
   },
   {
    "query": "Is Estonia_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.557
+   "seconds": 0.443
   },
   {
    "query": "Is Finland_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.02
+   "seconds": 0.417
   },
   {
    "query": "Is Finland_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.563
+   "seconds": 0.862
   },
   {
    "query": "Is Finland_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.56
+   "seconds": 0.447
   },
   {
    "query": "Is Finland_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.985
+   "seconds": 0.834
   },
   {
    "query": "Is Finland_2021 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.6375,
-   "seconds": 2.562
+   "value": 0.5,
+   "seconds": 0.885
   },
   {
    "query": "Is Finland_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.903
+   "seconds": 0.455
   },
   {
    "query": "Is Finland_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.058
+   "seconds": 0.466
   },
   {
    "query": "Is Finland_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.553
+   "seconds": 0.882
   },
   {
    "query": "Is France_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.549
+   "seconds": 0.457
   },
   {
    "query": "Is France_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.042
+   "seconds": 0.886
   },
   {
    "query": "Is France_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.574
+   "seconds": 0.888
   },
   {
    "query": "Is France_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.538
+   "seconds": 0.469
   },
   {
    "query": "Is France_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.004
+   "seconds": 0.448
   },
   {
    "query": "Is France_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0033,
-   "seconds": 2.564
+   "seconds": 0.868
   },
   {
    "query": "Is France_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.527
+   "seconds": 0.471
   },
   {
    "query": "Is France_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 3.007
+   "seconds": 0.856
   },
   {
    "query": "Is Germany_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.548
+   "seconds": 0.452
   },
   {
    "query": "Is Germany_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.496
+   "seconds": 0.861
   },
   {
    "query": "Is Germany_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.05
+   "seconds": 0.853
   },
   {
    "query": "Is Germany_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.532
+   "seconds": 0.491
   },
   {
    "query": "Is Germany_2021 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.72,
-   "seconds": 2.536
+   "value": 0.61,
+   "seconds": 0.49
   },
   {
    "query": "Is Germany_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 3.047
+   "seconds": 0.86
   },
   {
    "query": "Is Germany_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.525
+   "seconds": 0.872
   },
   {
    "query": "Is Germany_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.502
+   "seconds": 0.459
   },
   {
    "query": "Is Greece_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.014
+   "seconds": 0.428
   },
   {
    "query": "Is Greece_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.588
+   "seconds": 0.838
   },
   {
    "query": "Is Greece_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.541
+   "seconds": 0.451
   },
   {
    "query": "Is Greece_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.05
+   "seconds": 0.973
   },
   {
    "query": "Is Greece_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.568
+   "seconds": 0.859
   },
   {
    "query": "Is Greece_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.2,
-   "seconds": 2.508
+   "seconds": 0.508
   },
   {
    "query": "Is Greece_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.144
+   "seconds": 0.459
   },
   {
    "query": "Is Greece_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.548
+   "seconds": 0.851
   },
   {
    "query": "Is Ireland_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.55
+   "seconds": 0.732
   },
   {
    "query": "Is Ireland_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.025
+   "seconds": 0.873
   },
   {
    "query": "Is Ireland_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.551
+   "seconds": 0.871
   },
   {
    "query": "Is Ireland_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.542
+   "seconds": 0.472
   },
   {
    "query": "Is Ireland_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.072
+   "seconds": 0.463
   },
   {
    "query": "Is Ireland_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.565
+   "seconds": 0.822
   },
   {
    "query": "Is Ireland_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.548
+   "seconds": 0.469
   },
   {
    "query": "Is Ireland_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 3.039
+   "seconds": 0.845
   },
   {
    "query": "Is Israel_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.576
+   "seconds": 0.838
   },
   {
    "query": "Is Israel_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.563
+   "seconds": 0.466
   },
   {
    "query": "Is Israel_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.067
+   "seconds": 0.459
   },
   {
    "query": "Is Israel_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.579
+   "seconds": 0.833
   },
   {
    "query": "Is Israel_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.527
+   "seconds": 0.488
   },
   {
    "query": "Is Israel_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 3.034
+   "seconds": 0.862
   },
   {
    "query": "Is Israel_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 2.556
+   "seconds": 0.461
   },
   {
    "query": "Is Israel_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.561
+   "seconds": 0.884
   },
   {
    "query": "Is Italy_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.996
+   "seconds": 0.462
   },
   {
    "query": "Is Italy_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.56
+   "seconds": 0.843
   },
   {
    "query": "Is Italy_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.52
+   "seconds": 0.865
   },
   {
    "query": "Is Italy_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.078
+   "seconds": 0.472
   },
   {
    "query": "Is Italy_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.513
+   "seconds": 0.514
   },
   {
    "query": "Is Italy_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.504
+   "seconds": 0.91
   },
   {
    "query": "Is Italy_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.041
+   "seconds": 0.474
   },
   {
    "query": "Is Italy_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.547
+   "seconds": 0.846
   },
   {
    "query": "Is Latvia_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.536
+   "seconds": 1.135
   },
   {
    "query": "Is Latvia_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.993
+   "seconds": 0.46
   },
   {
    "query": "Is Latvia_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.523
+   "seconds": 0.445
   },
   {
    "query": "Is Latvia_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.521
+   "seconds": 0.814
   },
   {
    "query": "Is Latvia_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.024
+   "seconds": 0.888
   },
   {
    "query": "Is Latvia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.526
+   "seconds": 0.463
   },
   {
    "query": "Is Latvia_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.526
+   "seconds": 0.434
   },
   {
    "query": "Is Latvia_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 3.014
+   "seconds": 0.869
   },
   {
    "query": "Is Lithuania_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.546
+   "seconds": 0.487
   },
   {
    "query": "Is Lithuania_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.543
+   "seconds": 0.826
   },
   {
    "query": "Is Lithuania_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.027
+   "seconds": 0.982
   },
   {
    "query": "Is Lithuania_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.57
+   "seconds": 0.48
   },
   {
    "query": "Is Lithuania_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.597
+   "seconds": 0.433
   },
   {
    "query": "Is Lithuania_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 3.021
+   "seconds": 0.882
   },
   {
    "query": "Is Lithuania_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.573
+   "seconds": 0.478
   },
   {
    "query": "Is Lithuania_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.544
+   "seconds": 0.866
   },
   {
    "query": "Is Luxembourg_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.006
+   "seconds": 0.885
   },
   {
    "query": "Is Luxembourg_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.596
+   "seconds": 0.47
   },
   {
    "query": "Is Luxembourg_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.535
+   "seconds": 0.435
   },
   {
    "query": "Is Luxembourg_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.098
+   "seconds": 0.879
   },
   {
    "query": "Is Luxembourg_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.551
+   "seconds": 0.912
   },
   {
    "query": "Is Luxembourg_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.563
+   "seconds": 0.466
   },
   {
    "query": "Is Luxembourg_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.024
+   "seconds": 0.462
   },
   {
    "query": "Is Luxembourg_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.544
+   "seconds": 0.878
   },
   {
    "query": "Is Netherlands_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.52
+   "seconds": 0.455
   },
   {
    "query": "Is Netherlands_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.057
+   "seconds": 0.816
   },
   {
    "query": "Is Netherlands_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.549
+   "seconds": 0.477
   },
   {
    "query": "Is Netherlands_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.566
+   "seconds": 0.867
   },
   {
    "query": "Is Netherlands_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.032
+   "seconds": 0.851
   },
   {
    "query": "Is Netherlands_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.572
+   "seconds": 0.456
   },
   {
    "query": "Is Netherlands_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.566
+   "seconds": 0.473
   },
   {
    "query": "Is Netherlands_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 3.018
+   "seconds": 0.861
   },
   {
    "query": "Is Norway_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.573
+   "seconds": 0.872
   },
   {
    "query": "Is Norway_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.527
+   "seconds": 0.453
   },
   {
    "query": "Is Norway_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.017
+   "seconds": 0.463
   },
   {
    "query": "Is Norway_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.563
+   "seconds": 0.861
   },
   {
    "query": "Is Norway_2021 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.705,
-   "seconds": 2.54
+   "value": 0.59,
+   "seconds": 0.488
   },
   {
    "query": "Is Norway_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 3.018
+   "seconds": 0.854
   },
   {
    "query": "Is Norway_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 2.523
+   "seconds": 0.853
   },
   {
    "query": "Is Norway_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.556
+   "seconds": 0.447
   },
   {
    "query": "Is Poland_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.005
+   "seconds": 0.449
   },
   {
    "query": "Is Poland_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.557
+   "seconds": 0.825
   },
   {
    "query": "Is Poland_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.548
+   "seconds": 0.456
   },
   {
    "query": "Is Poland_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.028
+   "seconds": 0.862
   },
   {
    "query": "Is Poland_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.583
+   "seconds": 0.423
   },
   {
    "query": "Is Poland_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.548
+   "seconds": 0.858
   },
   {
    "query": "Is Poland_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 3.041
+   "seconds": 0.453
   },
   {
    "query": "Is Poland_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.552
+   "seconds": 0.811
   },
   {
    "query": "Is Portugal_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.518
+   "seconds": 0.854
   },
   {
    "query": "Is Portugal_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.996
+   "seconds": 0.448
   },
   {
    "query": "Is Portugal_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.61
+   "seconds": 0.447
   },
   {
    "query": "Is Portugal_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.665
+   "seconds": 0.909
   },
   {
    "query": "Is Portugal_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.202
+   "seconds": 0.459
   },
   {
    "query": "Is Portugal_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.856
+   "seconds": 0.808
   },
   {
    "query": "Is Portugal_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.673
+   "seconds": 0.881
   },
   {
    "query": "Is Portugal_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 3.167
+   "seconds": 0.463
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.538
+   "seconds": 0.424
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of HighIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.55
+   "seconds": 0.837
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.052
+   "seconds": 0.867
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.568
+   "seconds": 0.439
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.568
+   "seconds": 0.421
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 3.098
+   "seconds": 0.837
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 2.595
+   "seconds": 0.449
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.571
+   "seconds": 0.809
   },
   {
    "query": "Is Romania_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.05
+   "seconds": 0.463
   },
   {
    "query": "Is Romania_2021 instance of HighIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.599
+   "seconds": 0.848
   },
   {
    "query": "Is Romania_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.6
+   "seconds": 0.856
   },
   {
    "query": "Is Romania_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.045
+   "seconds": 0.473
   },
   {
    "query": "Is Romania_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.559
+   "seconds": 0.505
   },
   {
    "query": "Is Romania_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.545
+   "seconds": 0.901
   },
   {
    "query": "Is Romania_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 3.104
+   "seconds": 0.889
   },
   {
    "query": "Is Romania_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.59
+   "seconds": 0.467
   },
   {
    "query": "Is Serbia_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.567
+   "seconds": 0.474
   },
   {
    "query": "Is Serbia_2021 instance of HighIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.105
+   "seconds": 0.891
   },
   {
    "query": "Is Serbia_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.592
+   "seconds": 0.479
   },
   {
    "query": "Is Serbia_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.2257,
-   "seconds": 2.558
+   "seconds": 1.224
   },
   {
    "query": "Is Serbia_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.5647,
-   "seconds": 3.09
+   "seconds": 1.042
   },
   {
    "query": "Is Serbia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.2,
-   "seconds": 2.576
+   "seconds": 0.428
   },
   {
    "query": "Is Serbia_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 2.555
+   "seconds": 0.456
   },
   {
    "query": "Is Serbia_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.2,
-   "seconds": 3.054
+   "seconds": 0.876
   },
   {
    "query": "Is Slovakia_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.556
+   "seconds": 0.875
   },
   {
    "query": "Is Slovakia_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.539
+   "seconds": 0.446
   },
   {
    "query": "Is Slovakia_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.07
+   "seconds": 0.493
   },
   {
    "query": "Is Slovakia_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.557
+   "seconds": 0.934
   },
   {
    "query": "Is Slovakia_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.555
+   "seconds": 0.463
   },
   {
    "query": "Is Slovakia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 3.063
+   "seconds": 0.92
   },
   {
    "query": "Is Slovakia_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.558
+   "seconds": 0.471
   },
   {
    "query": "Is Slovakia_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.575
+   "seconds": 0.873
   },
   {
    "query": "Is Slovenia_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.083
+   "seconds": 0.432
   },
   {
    "query": "Is Slovenia_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.577
+   "seconds": 0.901
   },
   {
    "query": "Is Slovenia_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.55
+   "seconds": 0.877
   },
   {
    "query": "Is Slovenia_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.102
+   "seconds": 0.48
   },
   {
    "query": "Is Slovenia_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.575
+   "seconds": 0.472
   },
   {
    "query": "Is Slovenia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.578
+   "seconds": 0.864
   },
   {
    "query": "Is Slovenia_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.091
+   "seconds": 0.454
   },
   {
    "query": "Is Slovenia_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.565
+   "seconds": 0.862
   },
   {
    "query": "Is Spain_2021 instance of EuroAreaTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.553
+   "seconds": 0.854
   },
   {
    "query": "Is Spain_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.277
+   "seconds": 0.43
   },
   {
    "query": "Is Spain_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.015
+   "seconds": 0.467
   },
   {
    "query": "Is Spain_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.64
+   "seconds": 0.892
   },
   {
    "query": "Is Spain_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 3.168
+   "seconds": 0.863
   },
   {
    "query": "Is Spain_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.1933,
-   "seconds": 3.055
+   "seconds": 0.458
   },
   {
    "query": "Is Spain_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.716
+   "seconds": 0.479
   },
   {
    "query": "Is Spain_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 3.133
+   "seconds": 0.823
   },
   {
    "query": "Is Sweden_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.011
+   "seconds": 0.464
   },
   {
    "query": "Is Sweden_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.982
+   "seconds": 0.877
   },
   {
    "query": "Is Sweden_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.317
+   "seconds": 0.861
   },
   {
    "query": "Is Sweden_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.687
+   "seconds": 0.483
   },
   {
    "query": "Is Sweden_2021 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.75,
-   "seconds": 2.606
+   "value": 0.71,
+   "seconds": 0.507
   },
   {
    "query": "Is Sweden_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.562
+   "seconds": 0.85
   },
   {
    "query": "Is Sweden_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 3.161
+   "seconds": 0.448
   },
   {
    "query": "Is Sweden_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.572
+   "seconds": 0.85
   },
   {
    "query": "Is Switzerland_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.563
+   "seconds": 0.853
   },
   {
    "query": "Is Switzerland_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 3.169
+   "seconds": 0.446
   },
   {
    "query": "Is Switzerland_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.706
+   "seconds": 0.47
   },
   {
    "query": "Is Switzerland_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.563
+   "seconds": 0.853
   },
   {
    "query": "Is Switzerland_2021 instance of SustainableEconomicPerformance ? >= ",
-   "value": 0.75,
-   "seconds": 3.114
+   "value": 0.73,
+   "seconds": 0.877
   },
   {
    "query": "Is Switzerland_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.644
+   "seconds": 0.463
   },
   {
    "query": "Is Switzerland_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 2.561
+   "seconds": 0.455
   },
   {
    "query": "Is Switzerland_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 3.024
+   "seconds": 0.839
   },
   {
    "query": "Is United_Kingdom_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.624
+   "seconds": 0.457
   },
   {
    "query": "Is United_Kingdom_2021 instance of HighIncomeTerritory ? >= ",
-   "value": 0.0,
-   "seconds": 2.586
+   "value": 1.0,
+   "seconds": 0.87
   },
   {
    "query": "Is United_Kingdom_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.08
+   "seconds": 0.427
   },
   {
    "query": "Is United_Kingdom_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 2.553
+   "seconds": 0.888
   },
   {
    "query": "Is United_Kingdom_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.565
+   "seconds": 0.856
   },
   {
    "query": "Is United_Kingdom_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 3.113
+   "seconds": 0.424
   },
   {
    "query": "Is United_Kingdom_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 2.645
+   "seconds": 0.444
   },
   {
    "query": "Is United_Kingdom_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.583
+   "seconds": 0.854
   },
   {
    "query": "Is United_States_2021 instance of EuroAreaTerritory ? >= ",
    "value": 0.0,
-   "seconds": 3.099
+   "seconds": 0.858
   },
   {
    "query": "Is United_States_2021 instance of HighIncomeTerritory ? >= ",
    "value": 1.0,
-   "seconds": 2.593
+   "seconds": 0.432
   },
   {
    "query": "Is United_States_2021 instance of MiddleIncomeTerritory ? >= ",
    "value": 0.0,
-   "seconds": 2.556
+   "seconds": 0.453
   },
   {
    "query": "Is United_States_2021 instance of GreenTransitionReadiness ? >= ",
    "value": 0.55,
-   "seconds": 3.034
+   "seconds": 0.852
   },
   {
    "query": "Is United_States_2021 instance of SustainableEconomicPerformance ? >= ",
    "value": 0.75,
-   "seconds": 2.795
+   "seconds": 0.419
   },
   {
    "query": "Is United_States_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.753
+   "seconds": 0.861
   },
   {
    "query": "Is United_States_2021 instance of EuroAreaGreenReadiness ? >= ",
    "value": 0.0,
-   "seconds": 3.337
+   "seconds": 0.454
   },
   {
    "query": "Is United_States_2021 instance of MiddleIncomeStructuralStress ? >= ",
    "value": 0.0,
-   "seconds": 2.644
+   "seconds": 0.814
   }
  ]
 }

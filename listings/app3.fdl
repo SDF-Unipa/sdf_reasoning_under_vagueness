@@ -1,0 +1,11 @@
+    (instance CL10344_EURO_AREA EuroArea 1.0)
+    (instance CL10351_1_HIGH_INCOME HighIncome 1.0)
+    (instance CL10352_2_UPPER_MIDDLE_INCOME MiddleIncome 1.0)
+    (instance CL10353_3_LOWER_MIDDLE_INCOME MiddleIncome 1.0)
+    (define-concept EuroAreaTerritory      (some hasLocation (some hasEconomy EuroArea)))
+    (define-concept HighIncomeTerritory    (some hasLocation (some hasEconomy HighIncome)))
+    (define-concept MiddleIncomeTerritory  (some hasLocation (some hasEconomy MiddleIncome)))
+    (define-concept EuroAreaGreenReadiness (and EuroAreaTerritory GreenTransitionReadiness))
+    (define-concept MiddleIncomeStructuralStress
+        (and MiddleIncomeTerritory StructuralDevelopmentStress))
+    

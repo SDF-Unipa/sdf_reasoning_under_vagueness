@@ -5,666 +5,666 @@
    "SDF_ext.owl"
   ],
   "individuals": 248,
-  "triples": 12048,
+  "triples": 12171,
   "renamed": {
-   "1.1.1_a_Switzerland_2021": "1.1.1_(a)_Switzerland_2021",
-   "1.1.1_a_Republic_of_Moldova_2021": "1.1.1_(a)_Republic_of_Moldova_2021",
    "1.1.1_a_Estonia_2021": "1.1.1_(a)_Estonia_2021",
-   "1.1.1_a_Sweden_2021": "1.1.1_(a)_Sweden_2021",
-   "1.1.1_a_Croatia_2021": "1.1.1_(a)_Croatia_2021",
-   "1.1.1_a_Armenia_2021": "1.1.1_(a)_Armenia_2021",
-   "1.1.1_a_Latvia_2021": "1.1.1_(a)_Latvia_2021",
-   "1.1.1_a_Portugal_2021": "1.1.1_(a)_Portugal_2021",
-   "1.1.1_a_France_2021": "1.1.1_(a)_France_2021",
-   "1.1.1_a_United_Kingdom_2021": "1.1.1_(a)_United_Kingdom_2021",
-   "1.1.1_a_Greece_2021": "1.1.1_(a)_Greece_2021",
-   "1.1.1_a_Netherlands_2021": "1.1.1_(a)_Netherlands_2021",
-   "1.1.1_a_Luxembourg_2021": "1.1.1_(a)_Luxembourg_2021",
-   "1.1.1_a_Lithuania_2021": "1.1.1_(a)_Lithuania_2021",
-   "1.1.1_a_Norway_2021": "1.1.1_(a)_Norway_2021",
-   "1.1.1_a_Ireland_2021": "1.1.1_(a)_Ireland_2021",
-   "1.1.1_a_Poland_2021": "1.1.1_(a)_Poland_2021",
-   "1.1.1_a_Israel_2021": "1.1.1_(a)_Israel_2021",
-   "1.1.1_a_Denmark_2021": "1.1.1_(a)_Denmark_2021",
-   "1.1.1_a_Finland_2021": "1.1.1_(a)_Finland_2021",
-   "1.1.1_a_Spain_2021": "1.1.1_(a)_Spain_2021",
-   "1.1.1_a_Germany_2021": "1.1.1_(a)_Germany_2021",
-   "1.1.1_a_Italy_2021": "1.1.1_(a)_Italy_2021",
-   "1.1.1_a_United_States_2021": "1.1.1_(a)_United_States_2021",
    "1.1.1_a_Austria_2021": "1.1.1_(a)_Austria_2021",
+   "1.1.1_a_Lithuania_2021": "1.1.1_(a)_Lithuania_2021",
+   "1.1.1_a_Portugal_2021": "1.1.1_(a)_Portugal_2021",
+   "1.1.1_a_Germany_2021": "1.1.1_(a)_Germany_2021",
    "1.1.1_a_Romania_2021": "1.1.1_(a)_Romania_2021",
-   "1.1.1_a_Czechia_2021": "1.1.1_(a)_Czechia_2021",
    "1.1.1_a_Belgium_2021": "1.1.1_(a)_Belgium_2021",
-   "Indicator_1.1.1_a": "Indicator_1.1.1_(a)",
-   "1.1.1_a_Slovenia_2021": "1.1.1_(a)_Slovenia_2021",
+   "1.1.1_a_Italy_2021": "1.1.1_(a)_Italy_2021",
+   "1.1.1_a_Republic_of_Moldova_2021": "1.1.1_(a)_Republic_of_Moldova_2021",
+   "1.1.1_a_Israel_2021": "1.1.1_(a)_Israel_2021",
+   "1.1.1_a_Switzerland_2021": "1.1.1_(a)_Switzerland_2021",
+   "1.1.1_a_Finland_2021": "1.1.1_(a)_Finland_2021",
+   "1.1.1_a_Latvia_2021": "1.1.1_(a)_Latvia_2021",
+   "1.1.1_a_Greece_2021": "1.1.1_(a)_Greece_2021",
+   "1.1.1_a_Croatia_2021": "1.1.1_(a)_Croatia_2021",
+   "1.1.1_a_Serbia_2021": "1.1.1_(a)_Serbia_2021",
+   "1.1.1_a_Ireland_2021": "1.1.1_(a)_Ireland_2021",
+   "1.1.1_a_France_2021": "1.1.1_(a)_France_2021",
+   "1.1.1_a_Czechia_2021": "1.1.1_(a)_Czechia_2021",
+   "1.1.1_a_Spain_2021": "1.1.1_(a)_Spain_2021",
+   "1.1.1_a_United_Kingdom_2021": "1.1.1_(a)_United_Kingdom_2021",
+   "1.1.1_a_Sweden_2021": "1.1.1_(a)_Sweden_2021",
+   "1.1.1_a_Norway_2021": "1.1.1_(a)_Norway_2021",
+   "1.1.1_a_Netherlands_2021": "1.1.1_(a)_Netherlands_2021",
+   "1.1.1_a_United_States_2021": "1.1.1_(a)_United_States_2021",
    "1.1.1_a_Slovakia_2021": "1.1.1_(a)_Slovakia_2021",
-   "1.1.1_a_Serbia_2021": "1.1.1_(a)_Serbia_2021"
+   "1.1.1_a_Slovenia_2021": "1.1.1_(a)_Slovenia_2021",
+   "1.1.1_a_Armenia_2021": "1.1.1_(a)_Armenia_2021",
+   "1.1.1_a_Denmark_2021": "1.1.1_(a)_Denmark_2021",
+   "1.1.1_a_Luxembourg_2021": "1.1.1_(a)_Luxembourg_2021",
+   "1.1.1_a_Poland_2021": "1.1.1_(a)_Poland_2021",
+   "Indicator_1.1.1_a": "Indicator_1.1.1_(a)"
   },
-  "slice_seconds": 0.83,
-  "owl2fdl_seconds": 125.8,
-  "kb_lines": 2253
+  "slice_seconds": 0.98,
+  "owl2fdl_seconds": 150.72,
+  "kb_lines": 2952
  },
  "parse_seconds": 0.06,
  "results": [
   {
    "query": "Is Armenia_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 6.982
+   "seconds": 0.951
   },
   {
    "query": "Is Armenia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.364
+   "seconds": 0.705
   },
   {
    "query": "Is Armenia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.261
+   "seconds": 0.37
   },
   {
    "query": "Is Armenia_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.243
+   "seconds": 0.365
   },
   {
    "query": "Is Austria_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.643
+   "seconds": 0.689
   },
   {
    "query": "Is Austria_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.246
+   "seconds": 0.4
   },
   {
    "query": "Is Austria_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.307
+   "seconds": 0.724
   },
   {
    "query": "Is Austria_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.759
+   "seconds": 0.447
   },
   {
    "query": "Is Belgium_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.42
+   "seconds": 0.722
   },
   {
    "query": "Is Belgium_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.49
+   "seconds": 0.421
   },
   {
    "query": "Is Belgium_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.841
+   "seconds": 0.696
   },
   {
    "query": "Is Belgium_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.33
+   "seconds": 0.359
   },
   {
    "query": "Is Croatia_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.1667,
-   "seconds": 2.281
+   "seconds": 0.71
   },
   {
    "query": "Is Croatia_2021 instance of EconomicStress ? >= ",
    "value": 0.2333,
-   "seconds": 2.686
+   "seconds": 0.384
   },
   {
    "query": "Is Croatia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.1333,
-   "seconds": 2.313
+   "seconds": 0.677
   },
   {
    "query": "Is Croatia_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.3333,
-   "seconds": 2.28
+   "seconds": 0.356
   },
   {
    "query": "Is Czechia_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.709
+   "seconds": 0.39
   },
   {
    "query": "Is Czechia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.283
+   "seconds": 0.703
   },
   {
    "query": "Is Czechia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.241
+   "seconds": 0.364
   },
   {
    "query": "Is Czechia_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.259
+   "seconds": 0.683
   },
   {
    "query": "Is Denmark_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.675
+   "seconds": 0.389
   },
   {
    "query": "Is Denmark_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.277
+   "seconds": 0.703
   },
   {
    "query": "Is Denmark_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.695
+   "seconds": 0.348
   },
   {
    "query": "Is Denmark_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.358
+   "seconds": 0.691
   },
   {
    "query": "Is Estonia_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.326
+   "seconds": 0.376
   },
   {
    "query": "Is Estonia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.373
+   "seconds": 0.725
   },
   {
    "query": "Is Estonia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.713
+   "seconds": 0.345
   },
   {
    "query": "Is Estonia_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.347
+   "seconds": 0.727
   },
   {
    "query": "Is Finland_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.263
+   "seconds": 0.394
   },
   {
    "query": "Is Finland_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.241
+   "seconds": 0.707
   },
   {
    "query": "Is Finland_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.664
+   "seconds": 0.345
   },
   {
    "query": "Is Finland_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.266
+   "seconds": 0.716
   },
   {
    "query": "Is France_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0042,
-   "seconds": 2.741
+   "seconds": 0.378
   },
   {
    "query": "Is France_2021 instance of EconomicStress ? >= ",
    "value": 0.0058,
-   "seconds": 2.297
+   "seconds": 0.768
   },
   {
    "query": "Is France_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0033,
-   "seconds": 2.278
+   "seconds": 0.353
   },
   {
    "query": "Is France_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0083,
-   "seconds": 2.274
+   "seconds": 0.384
   },
   {
    "query": "Is Germany_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.708
+   "seconds": 0.71
   },
   {
    "query": "Is Germany_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.334
+   "seconds": 0.435
   },
   {
    "query": "Is Germany_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.321
+   "seconds": 0.677
   },
   {
    "query": "Is Germany_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.271
+   "seconds": 0.392
   },
   {
    "query": "Is Greece_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.25,
-   "seconds": 2.637
+   "seconds": 0.703
   },
   {
    "query": "Is Greece_2021 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.26
+   "seconds": 0.394
   },
   {
    "query": "Is Greece_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.2,
-   "seconds": 2.254
+   "seconds": 0.689
   },
   {
    "query": "Is Greece_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.5,
-   "seconds": 2.621
+   "seconds": 0.389
   },
   {
    "query": "Is Ireland_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.271
+   "seconds": 0.72
   },
   {
    "query": "Is Ireland_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.693
+   "seconds": 0.36
   },
   {
    "query": "Is Ireland_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.339
+   "seconds": 0.701
   },
   {
    "query": "Is Ireland_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.268
+   "seconds": 0.397
   },
   {
    "query": "Is Israel_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.243
+   "seconds": 0.707
   },
   {
    "query": "Is Israel_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.737
+   "seconds": 0.343
   },
   {
    "query": "Is Israel_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.282
+   "seconds": 0.694
   },
   {
    "query": "Is Israel_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.335
+   "seconds": 0.382
   },
   {
    "query": "Is Italy_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.265
+   "seconds": 0.704
   },
   {
    "query": "Is Italy_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.637
+   "seconds": 0.341
   },
   {
    "query": "Is Italy_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.251
+   "seconds": 0.347
   },
   {
    "query": "Is Italy_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.681
+   "seconds": 0.696
   },
   {
    "query": "Is Latvia_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.291
+   "seconds": 0.369
   },
   {
    "query": "Is Latvia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.248
+   "seconds": 0.711
   },
   {
    "query": "Is Latvia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.68
+   "seconds": 0.352
   },
   {
    "query": "Is Latvia_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.322
+   "seconds": 0.73
   },
   {
    "query": "Is Lithuania_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.254
+   "seconds": 0.37
   },
   {
    "query": "Is Lithuania_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.255
+   "seconds": 0.667
   },
   {
    "query": "Is Lithuania_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.619
+   "seconds": 0.348
   },
   {
    "query": "Is Lithuania_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.274
+   "seconds": 0.717
   },
   {
    "query": "Is Luxembourg_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.707
+   "seconds": 0.373
   },
   {
    "query": "Is Luxembourg_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.316
+   "seconds": 0.665
   },
   {
    "query": "Is Luxembourg_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.305
+   "seconds": 0.354
   },
   {
    "query": "Is Luxembourg_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.733
+   "seconds": 0.714
   },
   {
    "query": "Is Netherlands_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.297
+   "seconds": 0.37
   },
   {
    "query": "Is Netherlands_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.247
+   "seconds": 0.676
   },
   {
    "query": "Is Netherlands_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.247
+   "seconds": 0.354
   },
   {
    "query": "Is Netherlands_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.644
+   "seconds": 0.795
   },
   {
    "query": "Is Norway_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.315
+   "seconds": 0.375
   },
   {
    "query": "Is Norway_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.687
+   "seconds": 0.373
   },
   {
    "query": "Is Norway_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.307
+   "seconds": 0.648
   },
   {
    "query": "Is Norway_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.259
+   "seconds": 0.377
   },
   {
    "query": "Is Poland_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.673
+   "seconds": 0.688
   },
   {
    "query": "Is Poland_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.283
+   "seconds": 0.392
   },
   {
    "query": "Is Poland_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.27
+   "seconds": 0.655
   },
   {
    "query": "Is Poland_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.28
+   "seconds": 0.374
   },
   {
    "query": "Is Portugal_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.587
+   "seconds": 0.683
   },
   {
    "query": "Is Portugal_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.243
+   "seconds": 0.37
   },
   {
    "query": "Is Portugal_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.662
+   "seconds": 0.656
   },
   {
    "query": "Is Portugal_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.272
+   "seconds": 0.374
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.274
+   "seconds": 0.697
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.736
+   "seconds": 0.373
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.27
+   "seconds": 0.685
   },
   {
    "query": "Is Republic_of_Moldova_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.29
+   "seconds": 0.359
   },
   {
    "query": "Is Romania_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.681
+   "seconds": 0.71
   },
   {
    "query": "Is Romania_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.31
+   "seconds": 0.373
   },
   {
    "query": "Is Romania_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.322
+   "seconds": 0.36
   },
   {
    "query": "Is Romania_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.266
+   "seconds": 0.686
   },
   {
    "query": "Is Serbia_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.25,
-   "seconds": 2.693
+   "seconds": 0.405
   },
   {
    "query": "Is Serbia_2021 instance of EconomicStress ? >= ",
    "value": 0.35,
-   "seconds": 2.296
+   "seconds": 0.692
   },
   {
    "query": "Is Serbia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.2,
-   "seconds": 2.266
+   "seconds": 0.387
   },
   {
    "query": "Is Serbia_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.5,
-   "seconds": 2.238
+   "seconds": 0.68
   },
   {
    "query": "Is Slovakia_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.679
+   "seconds": 0.367
   },
   {
    "query": "Is Slovakia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.304
+   "seconds": 0.698
   },
   {
    "query": "Is Slovakia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.253
+   "seconds": 0.378
   },
   {
    "query": "Is Slovakia_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.725
+   "seconds": 0.672
   },
   {
    "query": "Is Slovenia_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.27
+   "seconds": 0.37
   },
   {
    "query": "Is Slovenia_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.253
+   "seconds": 0.692
   },
   {
    "query": "Is Slovenia_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.268
+   "seconds": 0.382
   },
   {
    "query": "Is Slovenia_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.685
+   "seconds": 0.668
   },
   {
    "query": "Is Spain_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.2417,
-   "seconds": 2.287
+   "seconds": 0.368
   },
   {
    "query": "Is Spain_2021 instance of EconomicStress ? >= ",
    "value": 0.3383,
-   "seconds": 2.267
+   "seconds": 0.375
   },
   {
    "query": "Is Spain_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.1933,
-   "seconds": 2.64
+   "seconds": 0.689
   },
   {
    "query": "Is Spain_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.4833,
-   "seconds": 2.253
+   "seconds": 0.35
   },
   {
    "query": "Is Sweden_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.704
+   "seconds": 0.718
   },
   {
    "query": "Is Sweden_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.3
+   "seconds": 0.371
   },
   {
    "query": "Is Sweden_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.303
+   "seconds": 0.696
   },
   {
    "query": "Is Sweden_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.304
+   "seconds": 0.364
   },
   {
    "query": "Is Switzerland_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.745
+   "seconds": 0.697
   },
   {
    "query": "Is Switzerland_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.252
+   "seconds": 0.373
   },
   {
    "query": "Is Switzerland_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.275
+   "seconds": 0.706
   },
   {
    "query": "Is Switzerland_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.262
+   "seconds": 0.358
   },
   {
    "query": "Is United_Kingdom_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.671
+   "seconds": 0.693
   },
   {
    "query": "Is United_Kingdom_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.288
+   "seconds": 0.392
   },
   {
    "query": "Is United_Kingdom_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.684
+   "seconds": 0.373
   },
   {
    "query": "Is United_Kingdom_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.271
+   "seconds": 0.658
   },
   {
    "query": "Is United_States_2021 instance of BasicNeedsStress ? >= ",
    "value": 0.0,
-   "seconds": 2.241
+   "seconds": 0.36
   },
   {
    "query": "Is United_States_2021 instance of EconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.689
+   "seconds": 0.682
   },
   {
    "query": "Is United_States_2021 instance of StructuralDevelopmentStress ? >= ",
    "value": 0.0,
-   "seconds": 2.325
+   "seconds": 0.381
   },
   {
    "query": "Is United_States_2021 instance of BroadSocioEconomicStress ? >= ",
    "value": 0.0,
-   "seconds": 2.291
+   "seconds": 0.677
   }
  ]
 }

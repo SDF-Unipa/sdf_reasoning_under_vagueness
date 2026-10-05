@@ -5,8 +5,8 @@ time (in fuzzyDL syntax, without editing the OWL 2 ontology):
 
     JoblessGrowth   = (some economicGrowthRate PositiveEconomicGrowth) and (some unemploymentRate HighUnemployment)
     VeryHighUnemployment = some unemploymentRate (very HighUnemployment)      -- "very" = linear modifier
-    SocialAlarm     = owa (0.6 0.3 0.1) (BasicNeedsStress EconomicStress StructuralDevelopmentStress)
-    InclusiveRebound = w-sum (0.4 TerritoryWithHighEconomicGrowth) (0.3 TerritoryWithLowUnemployment) (0.3 TerritoryWithLowPoverty)
+    SocialAlarm     = owa (0.5 0.3 0.2) (BasicNeedsStress EconomicStress StructuralDevelopmentStress)
+    InclusiveRebound = w-sum (0.5 TerritoryWithHighEconomicGrowth) (0.25 TerritoryWithLowUnemployment) (0.25 TerritoryWithLowPoverty)
 
 and by asking TBox-level questions: to what degree does a crisp "severe" concept of the ontology
 imply its graded counterpart (min-subs?), and can two linguistic terms of the same feature hold at

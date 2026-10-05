@@ -1,0 +1,16 @@
+(symmetric borders)
+(related Italy France borders 1.0)
+(define-concept Year2021 (= referenceYear 2021))
+(define-concept StressedNeighbourhood
+    (some hasLocation (some borders (some isLocationOf (and Year2021 EconomicStress)))))
+(define-concept LandReachableStress
+    (some hasLocation (some hasDistance (some isLocationOf (and Year2021 EconomicStress)))))
+(define-concept ShortDistanceCheck (some hasDistanceValue ShortDistance))
+(min-instance? Italy_2021 EconomicStress)
+(min-instance? Italy_2021 StressedNeighbourhood)
+(min-instance? Armenia_2021 LandReachableStress)
+(min-related? Italy France hasDistance)
+(min-instance? Distance_France_Italy BorderingDistance)
+(min-instance? Distance_France_Italy ShortDistanceCheck)
+(min-instance? Distance_France_Italy MidDistanceCheck)
+(min-instance? Distance_France_Italy LongDistanceCheck)
